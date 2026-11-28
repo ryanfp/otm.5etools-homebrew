@@ -54,7 +54,7 @@
 			"name": "Thrown",
 			"abbreviation": "T",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
 			"entries": [
 				{
 					"type": "entries",
@@ -70,7 +70,7 @@
 			"name": "Ammunition",
 			"abbreviation": "AMMO",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
 			"entries": [
 				{
 					"type": "entries",
