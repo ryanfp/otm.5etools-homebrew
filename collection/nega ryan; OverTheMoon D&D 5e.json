@@ -5,6 +5,7 @@
 				"json": "OTMDnD5e",
 				"abbreviation": "OTM5e",
 				"full": "OverTheMoon D&D 5e",
+				"url": "https://overthemoondnd.com/home",
 				"authors": [
 					"nega_ryan"
 				],
@@ -15,8 +16,10 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1794889996,
+		"dateLastModified": 1795844698,
 		"edition": "one",
+		"color": "0C8B97",
+		"colorNight": "28DEED",
 		"spellSchools": {
 			"BM": {
 				"full": "Biomancy",
@@ -29,20 +32,67 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "33516ce2e1"
+		"_dateLastModifiedHash": "e46ff85fb8"
 	},
 	"itemProperty": [
 		{
-			"name": "Aerodynamic",
-			"abbreviation": "AER",
+			"name": "Reach",
+			"abbreviation": "R",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
 				{
 					"type": "entries",
+					"name": "Reach",
+					"entries": [
+						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
+					]
+				}
+			]
+		},
+		{
+			"name": "Thrown",
+			"abbreviation": "T",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Thrown",
+					"entries": [
+						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
+						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ammunition",
+			"abbreviation": "AMMO",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Ammunition",
+					"entries": [
+						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
+						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aerodynamic",
+			"abbreviation": "AER",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.dmg2}})",
+			"entries": [
+				{
+					"type": "entries",
 					"name": "Aerodynamic",
 					"entries": [
-						"When you throw this weapon, it deals the damage shown in parentheses instead of its normal damage."
+						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
 					]
 				}
 			]
@@ -57,37 +107,38 @@
 					"type": "entries",
 					"name": "Agile",
 					"entries": [
-						"This weapon can be drawn or stowed as a {@variantrule Reaction|XPHB} or part of the {@action Attack|XPHB} action."
+						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB}. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
 					]
 				}
 			]
 		},
 		{
-			"name": "Cumbersome",
-			"abbreviation": "CUM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Cumbersome",
-					"entries": [
-						"This weapon is much bulkier than normal, and creatures who wield can only equip or stow it as an {@action |XPHB}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Armor Piercing",
+			"name": "Armor-Piercing",
 			"abbreviation": "AP",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Armor Piercing",
+					"name": "Armor-Piercing",
 					"entries": [
-						"This weapon ignores {@variantrule Resistance|XPHB} to piercing damage and treats {@variantrule Immunity|XPHB} to piercing damage as Resistance. It also ignores instances of nonmagical Damage Reduction granted by armor."
+						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
+						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
+					]
+				}
+			]
+		},
+		{
+			"name": "Attached",
+			"abbreviation": "ATT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Attached",
+					"entries": [
+						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
 					]
 				}
 			]
@@ -102,14 +153,14 @@
 					"type": "entries",
 					"name": "Brutal",
 					"entries": [
-						"When you score a {@variantrule Critical Hit|XPHB} with this weapon, roll one additional weapon damage die when determining the extra damage."
+						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
 					]
 				}
 			]
 		},
 		{
 			"name": "Concussive",
-			"abbreviation": "CON",
+			"abbreviation": "CONC",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
@@ -117,37 +168,68 @@
 					"type": "entries",
 					"name": "Concussive",
 					"entries": [
-						"Damage from this weapon counts as both bludgeoning and piercing; the target applies whichever of its {@variantrule Resistance|XPHB|resistances}, {@variantrule Immunity|XPHB|immunities}, or {@variantrule Vulnerability|XPHB|vulnerabilities} to those types is least favorable to it. {@variantrule Resistance|XPHB} to all physical damage applies as normal."
+						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
 					]
 				}
 			]
 		},
 		{
-			"name": "Defensive",
-			"abbreviation": "DEF",
+			"name": "CQC",
+			"abbreviation": "CQC",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Defensive",
+					"name": "CQC",
 					"entries": [
-						"While you wield one or more weapons with this property, you gain a +1 bonus to your {@variantrule AC|XPHB} if you are Proficient in the weapon and not using a shield."
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
 					]
 				}
 			]
 		},
 		{
-			"name": "Heavy",
-			"abbreviation": "H",
+			"name": "Cumbersome",
+			"abbreviation": "CUM",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Heavy",
+					"name": "Cumbersome",
 					"entries": [
-						"You have {@variantrule Disadvantage|XPHB} on Attack Rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at least 13. This weapon always requires a full {@variantrule Action|XPHB} to draw, stow, or reload, unless otherwise noted."
+						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
+					]
+				}
+			]
+		},
+		{
+			"name": "Demolitionist",
+			"abbreviation": "DEM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Demolitionist",
+					"entries": [
+						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
+					]
+				}
+			]
+		},
+		{
+			"name": "Firearm",
+			"abbreviation": "FIR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Firearm",
+					"entries": [
+						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
+						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
 					]
 				}
 			]
@@ -162,7 +244,22 @@
 					"type": "entries",
 					"name": "Indirect",
 					"entries": [
-						"This weapon ignores the AC bonus granted by shields."
+						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
+					]
+				}
+			]
+		},
+		{
+			"name": "Misfire",
+			"abbreviation": "MSF",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{prop_note}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Misfire",
+					"entries": [
+						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
 					]
 				}
 			]
@@ -177,14 +274,14 @@
 					"type": "entries",
 					"name": "Parry",
 					"entries": [
-						"This weapon has been designed to help you parry blows. While wielding this weapon, you can use your {@variantrule Reaction|XPHB} when you are hit by a melee attack to gain a +2 bonus to AC against the triggering attack, potentially causing it to miss."
+						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
 					]
 				}
 			]
 		},
 		{
 			"name": "Precise",
-			"abbreviation": "PRC",
+			"abbreviation": "PRE",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
@@ -192,22 +289,22 @@
 					"type": "entries",
 					"name": "Precise",
 					"entries": [
-						"This weapon can fire within its Long Range without suffering {@variantrule Disadvantage|XPHB} on its {@variantrule Attack Roll|XPHB}, and treats {@variantrule Cover|XPHB} as one step less (3/4ths Cover treated as ½ Cover, ½ Cover treated as none)."
+						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
 					]
 				}
 			]
 		},
 		{
-			"name": "Reach",
-			"abbreviation": "R",
+			"name": "Recoil",
+			"abbreviation": "RCL",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Reach",
+					"name": "Recoil",
 					"entries": [
-						"This weapon adds the number of feet shown in parentheses to your reach when you attack with it, as well as when determining your reach for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it."
+						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
 					]
 				}
 			]
@@ -216,13 +313,28 @@
 			"name": "Reload",
 			"abbreviation": "RLD",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
+			"template": "{{prop_name}} ({{item.reload}})",
 			"entries": [
 				{
 					"type": "entries",
 					"name": "Reload",
 					"entries": [
-						"This weapon can be fired a number of times equal to its reload score before it must be reloaded before it can be fired again. Reloading takes an {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB}. You must have a free hand to reload a firearm."
+						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
+					]
+				}
+			]
+		},
+		{
+			"name": "Returning",
+			"abbreviation": "RET",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Returning",
+					"entries": [
+						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
 					]
 				}
 			]
@@ -237,14 +349,30 @@
 					"type": "entries",
 					"name": "Scatter",
 					"entries": [
-						"This weapon instead fires a spread of bullets in a cone equal in distance to its Short Range. Targets within the area must succeed on a Reflex Saving Throw equal to your Exploit DC. On a success, the targets receive half damage, while on a failure they receive full damage."
+						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
+						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scourge",
+			"abbreviation": "SCG",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scourge",
+					"entries": [
+						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
 					]
 				}
 			]
 		},
 		{
 			"name": "Special",
-			"abbreviation": "S",
+			"abbreviation": "SP",
 			"source": "OTMDnD5e",
 			"template": "{{prop_name}}",
 			"entries": [
@@ -267,7 +395,7 @@
 					"type": "entries",
 					"name": "Subtle",
 					"entries": [
-						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon."
+						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
 					]
 				}
 			]
@@ -282,7 +410,7 @@
 					"type": "entries",
 					"name": "Unsportsmanlike",
 					"entries": [
-						"Deal an extra die of damage when this weapon hits a creature that is {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or Exposed."
+						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
 					]
 				}
 			]
@@ -333,7 +461,7 @@
 			"property": [
 				"F|XPHB",
 				"L|XPHB",
-				"T|XPHB"
+				"T|OTMDnD5e"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
@@ -365,7 +493,7 @@
 			"value": 20,
 			"weaponCategory": "simple",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"dmg1": "1d10",
@@ -398,7 +526,7 @@
 			"weaponCategory": "simple",
 			"property": [
 				"L|XPHB",
-				"T|XPHB"
+				"T|OTMDnD5e"
 			],
 			"range": "20/60",
 			"dmg1": "1d6",
@@ -430,15 +558,13 @@
 			"value": 50,
 			"weaponCategory": "simple",
 			"property": [
-				{
-					"uid": "AER|OTMDnD5e",
-					"note": "1d8"
-				},
-				"T|XPHB"
+				"AER|OTMDnD5e",
+				"T|OTMDnD5e"
 			],
 			"range": "80/320",
 			"dmg1": "1d6",
 			"dmgType": "P",
+			"dmg2": "1d8",
 			"spear": true,
 			"weapon": true,
 			"fluff": {
@@ -467,7 +593,7 @@
 			"weaponCategory": "simple",
 			"property": [
 				"L|XPHB",
-				"T|XPHB"
+				"T|OTMDnD5e"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
@@ -530,7 +656,7 @@
 			"value": 20,
 			"weaponCategory": "simple",
 			"property": [
-				"DEF|OTMDnD5e",
+				"PAR|OTMDnD5e",
 				"V|XPHB"
 			],
 			"dmg1": "1d6",
@@ -595,10 +721,10 @@
 			"property": [
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"S|OTMDnD5e",
-				"T|XPHB",
+				"T|OTMDnD5e",
 				"V|XPHB"
 			],
 			"range": "20/60",
@@ -612,7 +738,7 @@
 					"type": "entries",
 					"name": "Special",
 					"entries": [
-						"Only when this weapon is wielded with two hands, does it benefit from the {@itemProperty R|OTMDnD5e|Reach} (+5 ft.) property."
+						"Only when this weapon is wielded with two hands, does it benefit from the {@itemProperty R|OTMDnD5e|Reach} property."
 					]
 				}
 			],
@@ -642,7 +768,7 @@
 			"weaponCategory": "simple",
 			"property": [
 				"F|XPHB",
-				"T|XPHB"
+				"T|OTMDnD5e"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
@@ -673,7 +799,7 @@
 			"value": 2500,
 			"weaponCategory": "simple",
 			"property": [
-				"A|XPHB",
+				"AMMO|OTMDnD5e",
 				"LD|XPHB",
 				"2H|XPHB"
 			],
@@ -682,7 +808,7 @@
 			"dmgType": "P",
 			"crossbow": true,
 			"weapon": true,
-			"ammoType": "bolt|xphb",
+			"ammoType": "bolt|XPHB",
 			"fluff": {
 				"images": [
 					{
@@ -708,7 +834,7 @@
 			"value": 2500,
 			"weaponCategory": "simple",
 			"property": [
-				"A|XPHB",
+				"AMMO|OTMDnD5e",
 				"2H|XPHB"
 			],
 			"range": "80/320",
@@ -716,7 +842,7 @@
 			"dmgType": "P",
 			"bow": true,
 			"weapon": true,
-			"ammoType": "arrow|xphb",
+			"ammoType": "arrow|XPHB",
 			"fluff": {
 				"images": [
 					{
@@ -741,13 +867,13 @@
 			"value": 10,
 			"weaponCategory": "simple",
 			"property": [
-				"A|XPHB"
+				"AMMO|OTMDnD5e"
 			],
 			"range": "30/120",
 			"dmg1": "1d4",
 			"dmgType": "B",
 			"weapon": true,
-			"ammoType": "sling bullet|xphb",
+			"ammoType": "sling bulleT|OTMDnD5e",
 			"fluff": {
 				"images": [
 					{
@@ -806,17 +932,16 @@
 			"value": 1000,
 			"weaponCategory": "martial",
 			"property": [
-				{
-					"uid": "AER|OTMDnD5e",
-					"note": "1d6"
-				},
+				"AER|OTMDnD5e",
 				"F|XPHB",
 				"L|XPHB",
-				"T|XPHB"
+				"T|OTMDnD5e",
+				"RET|OTMDnD5e"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
 			"dmgType": "S",
+			"dmg2": "1d6",
 			"weapon": true,
 			"fluff": {
 				"images": [
@@ -844,7 +969,7 @@
 			"weaponCategory": "martial",
 			"property": [
 				"F|XPHB",
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"dmg1": "2d4",
@@ -906,10 +1031,10 @@
 			"weaponCategory": "martial",
 			"property": [
 				"BRU|OTMDnD5e",
-				"H|OTMDnD5e",
+				"H|XPHB",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"2H|XPHB"
 			],
@@ -942,7 +1067,7 @@
 			"value": 3000,
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"dmg1": "1d12",
@@ -972,11 +1097,11 @@
 			"rarity": "none",
 			"weaponCategory": "martial",
 			"property": [
-				"CON|OTMDnD5e",
-				"H|OTMDnD5e",
+				"CONC|OTMDnD5e",
+				"H|XPHB",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"2H|XPHB"
 			],
@@ -1008,7 +1133,7 @@
 			"value": 5000,
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"dmg1": "2d6",
@@ -1040,10 +1165,10 @@
 			"value": 2000,
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"S|OTMDnD5e",
 				"2H|XPHB"
@@ -1117,7 +1242,10 @@
 			"weaponCategory": "martial",
 			"property": [
 				"F|XPHB",
-				"S|OTMDnD5e",
+				{
+					"uid": "SCG|OTMDnD5e",
+					"note": "5"
+				},
 				"V|XPHB"
 			],
 			"dmg1": "1d4",
@@ -1191,7 +1319,7 @@
 			"value": 1000,
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"dmg1": "2d6",
@@ -1226,7 +1354,7 @@
 				"F|XPHB",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"2H|XPHB"
 			],
@@ -1247,7 +1375,7 @@
 				]
 			},
 			"entries": [
-				"Cai Chui consist of a length of chain or rope attached to a weight at one or both ends. They count as monk weapons."
+				"Dai Chui consist of a length of chain or rope attached to a weight at one or both ends. They count as monk weapons."
 			]
 		},
 		{
@@ -1261,7 +1389,7 @@
 			"weaponCategory": "martial",
 			"property": [
 				"BRU|OTMDnD5e",
-				"CON|OTMDnD5e"
+				"CONC|OTMDnD5e"
 			],
 			"dmg1": "1d8",
 			"dmgType": "P",
@@ -1334,10 +1462,10 @@
 			"value": 500,
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+10 ft."
+					"note": "10"
 				},
 				"2H|XPHB"
 			],
@@ -1466,11 +1594,11 @@
 			"rarity": "none",
 			"weaponCategory": "martial",
 			"property": [
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"IND|OTMDnD5e",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+5 ft."
+					"note": "5"
 				},
 				"2H|XPHB"
 			],
@@ -1567,8 +1695,8 @@
 			"value": 500,
 			"weaponCategory": "martial",
 			"property": [
-				"S|OTMDnD5e",
-				"T|XPHB",
+				"SP|OTMDnD5e",
+				"T|OTMDnD5e",
 				"UNS|OTMDnD5e",
 				"V|XPHB"
 			],
@@ -1642,7 +1770,7 @@
 			"value": 1500,
 			"weaponCategory": "martial",
 			"property": [
-				"CON|OTMDnD5e",
+				"CONC|OTMDnD5e",
 				"V|XPHB"
 			],
 			"dmg1": "1d8",
@@ -1711,7 +1839,7 @@
 				"IND|OTMDnD5e",
 				{
 					"uid": "R|OTMDnD5e",
-					"note": "+10 ft."
+					"note": "10"
 				}
 			],
 			"dmg1": "1d4",
@@ -1742,7 +1870,7 @@
 			"value": 1000,
 			"weaponCategory": "martial",
 			"property": [
-				"A|XPHB",
+				"AMMO|OTMDnD5e",
 				"LD|XPHB"
 			],
 			"range": "25/100",
@@ -1775,15 +1903,15 @@
 			"value": 300,
 			"weaponCategory": "martial",
 			"property": [
-				"S|OTMDnD5e",
-				"T|XPHB"
+				"SP|OTMDnD5e",
+				"T|OTMDnD5e"
 			],
 			"range": "10/30",
 			"weapon": true,
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Special",
+					"name": "Special: Pinned",
 					"entries": [
 						"When you hit a Large or smaller creature with a bola, it is knocked {@condition Prone|XPHB}. The creature can't rise from prone until it or another creature uses an action to free the prone creature."
 					]
@@ -1798,8 +1926,8 @@
 			"rarity": "none",
 			"weaponCategory": "martial",
 			"property": [
-				"A|XPHB",
-				"H|OTMDnD5e",
+				"AMMO|OTMDnD5e",
+				"H|XPHB",
 				"LD|XPHB",
 				"S|OTMDnD5e",
 				"2H|XPHB"
@@ -1843,7 +1971,7 @@
 			"value": 7500,
 			"weaponCategory": "martial",
 			"property": [
-				"A|XPHB",
+				"AMMO|OTMDnD5e",
 				"L|XPHB",
 				"LD|XPHB"
 			],
@@ -1852,7 +1980,7 @@
 			"dmgType": "P",
 			"crossbow": true,
 			"weapon": true,
-			"ammoType": "bolt|xphb",
+			"ammoType": "bolT|OTMDnD5e",
 			"fluff": {
 				"images": [
 					{
@@ -1878,9 +2006,9 @@
 			"value": 5000,
 			"weaponCategory": "martial",
 			"property": [
-				"A|XPHB",
+				"AMMO|OTMDnD5e",
 				"BRU|OTMDnD5e",
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"LD|XPHB",
 				"2H|XPHB"
 			],
@@ -1889,7 +2017,7 @@
 			"dmgType": "P",
 			"crossbow": true,
 			"weapon": true,
-			"ammoType": "bolt|xphb",
+			"ammoType": "bolT|OTMDnD5e",
 			"fluff": {
 				"images": [
 					{
@@ -1915,8 +2043,8 @@
 			"value": 5000,
 			"weaponCategory": "martial",
 			"property": [
-				"A|XPHB",
-				"H|OTMDnD5e",
+				"AMMO|OTMDnD5e",
+				"H|XPHB",
 				"2H|XPHB"
 			],
 			"range": "150/600",
@@ -1951,7 +2079,7 @@
 			"weaponCategory": "martial",
 			"property": [
 				"S|OTMDnD5e",
-				"T|XPHB"
+				"T|OTMDnD5e"
 			],
 			"range": "10/30",
 			"net": true,
@@ -1959,9 +2087,9 @@
 			"entries": [
 				{
 					"type": "entries",
-					"name": "Special",
+					"name": "Special: Pinned",
 					"entries": [
-						"A Large or smaller creature hit by a net is {@condition Restrained|XPHB} until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a {@dc 10} Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make."
+						"A Large or smaller creature hit by a net is {@condition Restrained|XPHB} until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a {@dc 12} {@skill Athletics} check, freeing itself or another creature within its reach on a success. Dealing 5 Slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net. When you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make."
 					]
 				}
 			],
@@ -1979,6 +2107,426 @@
 					}
 				]
 			}
+		},
+		{
+			"name": "Derringer",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 2,
+			"value": 15000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"L|XPHB",
+				"RLD|OTMDnD5e",
+				"SUB|OTMDnD5e"
+			],
+			"range": "20/60",
+			"reload": 1,
+			"dmg1": "2d4",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-derringer.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"A palm-sized, easily concealable, short-range matchlock pistol."
+			]
+		},
+		{
+			"name": "Harper",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 4,
+			"value": 20000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"L|XPHB",
+				"RLD|OTMDnD5e"
+			],
+			"range": "30/90",
+			"reload": 1,
+			"dmg1": "2d6",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-harper.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"A standard matchlock pistol, ideal as a side-arm, or to pair with a cutlass."
+			]
+		},
+		{
+			"name": "Blunderbuss",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 8,
+			"value": 30000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"CQC|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"RLD|OTMDnD5e",
+				"SCT|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "20/60",
+			"reload": 1,
+			"dmg1": "4d4",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-blunderbuss.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"The Blunderbuss is a firearm with a short, large caliber barrel which is flared at the muzzle. It's a terrifying weapon at close range."
+			]
+		},
+		{
+			"name": "Arquebus",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 10,
+			"value": 25000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"AP|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"RLD|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "40/120",
+			"reload": 1,
+			"dmg1": "2d8",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-arqebus.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"This smaller variant of the Musket is a lower-caliber, shorter barreled firearm developed for hunters, scouts, and close-quarters infantryman."
+			]
+		},
+		{
+			"name": "Caliver",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 12,
+			"value": 30000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"BRU|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"RLD|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "60/180",
+			"reload": 1,
+			"dmg1": "2d10",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-caliver.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"Essentially half-way between a Musket and an Arquebus, a Caliver has a higher bore and heavier barrel than the Arquebus, while being less heavy and unwieldy than a Musket."
+			]
+		},
+		{
+			"name": "Musket",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 15,
+			"value": 45000,
+			"weaponCategory": "simple",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"AP|OTMDnD5e",
+				"CUM|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"H|OTMDnD5e",
+				"RLD|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "80/240",
+			"reload": 1,
+			"dmg1": "2d12",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Leadball|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-simple-musket.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"One of the first firearms developed for marksmen, this muzzle-loading firearm was the standard weapon of choice for the Dhakaani military because of their reliability, range, and relatively low production cost. The Musket saw a small resurgence in use during the Last War by Dhakaani mercenaries or townsfolk in towns under siege."
+			]
+		},
+		{
+			"name": "Revolver",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 3,
+			"value": 30000,
+			"weaponCategory": "martial",
+			"property": [
+				"AGI|OTMDnD5e",
+				"AMMO|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"L|XPHB",
+				{
+					"uid": "MSF|OTMDnD5e",
+					"note": "1"
+				},
+				"RLD|OTMDnD5e"
+			],
+			"range": "30/150",
+			"reload": 6,
+			"dmg1": "2d6",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Cartridge|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-martial-revolver.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"A single-action pistol, the Revolver has a turning cylinder containing multiple chambers. Before firing, the hammer must be cocked to align the barrel with the next round."
+			]
+		},
+		{
+			"name": "Pepperbox",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 4,
+			"value": 50000,
+			"weaponCategory": "martial",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"AP|OTMDnD5e",
+				"CQC|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				{
+					"uid": "MSF|OTMDnD5e",
+					"note": "2"
+				},
+				"RLD|OTMDnD5e"
+			],
+			"range": "50/250",
+			"reload": 4,
+			"dmg1": "2d8",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Cartridge|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-martial-pepperbox.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"A higher caliber take on the revolver, the Pepperbox has four separate barrels that rotate, each loaded with its own round."
+			]
+		},
+		{
+			"name": "Carbine",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 8,
+			"value": 60000,
+			"weaponCategory": "martial",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"CUM|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				{
+					"uid": "MSF|OTMDnD5e",
+					"note": "4"
+				},
+				"RLD|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "80/400",
+			"reload": 10,
+			"dmg1": "2d10",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Cartridge|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-martial-carbine.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"A semi-automatic long-rifle which uses a lever built into the trigger guard to prime the next round out of the large chamber hosted behind the barrel."
+			]
+		},
+		{
+			"name": "Rampart",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "R|XPHB",
+			"rarity": "none",
+			"weight": 12,
+			"value": 75000,
+			"weaponCategory": "martial",
+			"property": [
+				"AMMO|OTMDnD5e",
+				"AP|OTMDnD5e",
+				"FIR|OTMDnD5e",
+				"H|OTMDnD5e",
+				{
+					"uid": "MSF|OTMDnD5e",
+					"note": "2"
+				},
+				"PRE|OTMDnD5e",
+				"RLD|OTMDnD5e",
+				"2H|XPHB"
+			],
+			"range": "160/800",
+			"reload": 1,
+			"dmg1": "3d8",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"ammoType": "Large Caliber Bullet|OTMDnD5e",
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/firearm-martial-rampart.webp"
+						},
+						"width": 640,
+						"height": 554
+					}
+				]
+			},
+			"entries": [
+				"An experimental, heavy caliber breechloading firearm, used to hunt large creatures or damage armored targets. A Rampart requires a special bullet that costs and weighs more than twice as much as an ordinary cartridge."
+			]
 		}
 	]
 }
