@@ -16,7 +16,7 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1795844698,
+		"dateLastModified": 1795921670,
 		"edition": "one",
 		"color": "0C8B97",
 		"colorNight": "28DEED",
@@ -32,391 +32,289 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "e46ff85fb8"
+		"_dateLastModifiedHash": "6ebaf0cde6"
 	},
-	"itemProperty": [
-		{
-			"name": "Reach",
-			"abbreviation": "R",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Reach",
-					"entries": [
-						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
-					]
-				}
-			]
-		},
-		{
-			"name": "Thrown",
-			"abbreviation": "T",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Thrown",
-					"entries": [
-						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
-						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
-					]
-				}
-			]
-		},
-		{
-			"name": "Ammunition",
-			"abbreviation": "AMMO",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Ammunition",
-					"entries": [
-						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
-						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
-					]
-				}
-			]
-		},
-		{
-			"name": "Aerodynamic",
-			"abbreviation": "AER",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.dmg2}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Aerodynamic",
-					"entries": [
-						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
-					]
-				}
-			]
-		},
-		{
-			"name": "Agile",
-			"abbreviation": "AGI",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Agile",
-					"entries": [
-						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB}. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
-					]
-				}
-			]
-		},
-		{
-			"name": "Armor-Piercing",
-			"abbreviation": "AP",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Armor-Piercing",
-					"entries": [
-						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
-						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
-					]
-				}
-			]
-		},
-		{
-			"name": "Attached",
-			"abbreviation": "ATT",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Attached",
-					"entries": [
-						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
-					]
-				}
-			]
-		},
-		{
-			"name": "Brutal",
-			"abbreviation": "BRU",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Brutal",
-					"entries": [
-						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		},
-		{
-			"name": "Concussive",
-			"abbreviation": "CONC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Concussive",
-					"entries": [
-						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
-					]
-				}
-			]
-		},
-		{
-			"name": "CQC",
-			"abbreviation": "CQC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "CQC",
-					"entries": [
-						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cumbersome",
-			"abbreviation": "CUM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Cumbersome",
-					"entries": [
-						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
-					]
-				}
-			]
-		},
-		{
-			"name": "Demolitionist",
-			"abbreviation": "DEM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Demolitionist",
-					"entries": [
-						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
-					]
-				}
-			]
-		},
-		{
-			"name": "Firearm",
-			"abbreviation": "FIR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Firearm",
-					"entries": [
-						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
-						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
-					]
-				}
-			]
-		},
-		{
-			"name": "Indirect",
-			"abbreviation": "IND",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Indirect",
-					"entries": [
-						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
-					]
-				}
-			]
-		},
-		{
-			"name": "Misfire",
-			"abbreviation": "MSF",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{prop_note}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Misfire",
-					"entries": [
-						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Parry",
-			"abbreviation": "PAR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Parry",
-					"entries": [
-						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Precise",
-			"abbreviation": "PRE",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Precise",
-					"entries": [
-						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
-					]
-				}
-			]
-		},
-		{
-			"name": "Recoil",
-			"abbreviation": "RCL",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Recoil",
-					"entries": [
-						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Reload",
-			"abbreviation": "RLD",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.reload}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Reload",
-					"entries": [
-						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
-					]
-				}
-			]
-		},
-		{
-			"name": "Returning",
-			"abbreviation": "RET",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Returning",
-					"entries": [
-						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scatter",
-			"abbreviation": "SCT",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scatter",
-					"entries": [
-						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
-						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scourge",
-			"abbreviation": "SCG",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scourge",
-					"entries": [
-						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
-					]
-				}
-			]
-		},
-		{
-			"name": "Special",
-			"abbreviation": "SP",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special",
-					"entries": [
-						"This weapon has a custom property that is detailed in this description."
-					]
-				}
-			]
-		},
-		{
-			"name": "Subtle",
-			"abbreviation": "SUB",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Subtle",
-					"entries": [
-						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Unsportsmanlike",
-			"abbreviation": "UNS",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Unsportsmanlike",
-					"entries": [
-						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		}
-	],
 	"baseitem": [
+		{
+			"name": "Dueling Cloak",
+			"source": "OTMDnD5e",
+			"type": "S|XPHB",
+			"typeAlt": "LS|OTMDnD5e",
+			"rarity": "none",
+			"value": 2500,
+			"weight": 1,
+			"ac": 0,
+			"entries": [
+				"A Dueling Cloak is worn across your back and doesn't occupy a hand. It grants no bonus to Armor Class on its own.",
+				{
+					"type": "entries",
+					"name": "Whirl",
+					"entries": [
+						"When another creature hits you with a melee attack roll, you can take a {@variantrule Reaction|XPHB} to whirl the cloak in front of you, gaining a +1 bonus to AC against that attack, potentially causing it to miss  you."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "No Sacrifice",
+					"entries": [
+						"A Dueling Cloak has no {@variantrule Hit Points|XPHB} and can't be {@variantrule Sacrifice|OTMDnD5e|Sacrificed}."
+					]
+				}
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/armor-light-dueling_cloak.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Buckler",
+			"source": "OTMDnD5e",
+			"type": "S|XPHB",
+			"typeAlt": "LS|OTMDnD5e",
+			"rarity": "none",
+			"value": 1000,
+			"weight": 2,
+			"ac": 1,
+			"vehHp": "10",
+			"entries": [
+				"A small, simple, and light {@item shield|PHB}. A Buckler can be carried in one of two ways: Held or Strapped. You can don or doff a Buckler, or switch it between Held and Strapped, as a {@variantrule Bonus Action|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Held",
+					"entries": [
+						"While Held, a Buckler grants a +1 bonus to AC. The hand holding it isn't free, so you can't use that hand to wield a weapon or to perform a spell's Somatic component."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Strapped",
+					"entries": [
+						"While Strapped to your forearm, a Buckler grants no bonus to AC, and your hand remains free. When another creature hits you with a melee attack roll, you can take a {@variantrule Reaction|XPHB} to gain a bonus to AC    against melee attacks equal to half your {@variantrule Proficiency|XPHB|Proficiency Bonus} (round down), potentially causing the attack to miss you. This bonus lasts until the start of your next turn. A Strapped    Buckler can't be Disarmed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hit Points",
+					"entries": [
+						"A Buckler has 10 {@variantrule Hit Points|XPHB} for the purpose of {@variantrule Sacrifice|OTMDnD5e|Sacrificing} it."
+					]
+				}
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/armor-light-shield_buckler.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Shield",
+			"source": "OTMDnD5e",
+			"type": "S|XPHB",
+			"typeAlt": "MS|OTMDnD5e",
+			"rarity": "none",
+			"value": 2500,
+			"weight": 6,
+			"ac": 2,
+			"vehHp": "25",
+			"strength": "11",
+			"entries": [
+				"While you have a Shield equipped, you gain the following benefit.",
+				{
+					"type": "entries",
+					"name": "Shield Push",
+					"entries": [
+						"Immediately after you hit a creature within 5 feet of you with an attack roll, you can take a {@variantrule Bonus Action|XPHB} to drive your Shield into it. The target must succeed on a Reflex saving throw against your Exploit Save DC or be pushed 5 feet straight away from you. A target one size larger than you has {@variantrule Advantage|XPHB} on the save, and a target two or more sizes larger than you succeeds automatically. "
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hit Points",
+					"entries": [
+						"A Shield has 25 {@variantrule Hit Points|XPHB} for the purpose of {@variantrule Sacrifice|OTMDnD5e|Sacrificing} it."
+					]
+				}
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/armor-medium-shield.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Tower Shield",
+			"source": "OTMDnD5e",
+			"type": "S|XPHB",
+			"typeAlt": "HS|OTMDnD5e",
+			"rarity": "none",
+			"value": 25000,
+			"weight": 25,
+			"ac": 3,
+			"vehHp": "50",
+			"strength": "17",
+			"entries": [
+				"While you have a Tower Shield equipped, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Weapon Restriction",
+					"entries": [
+						"While holding a Tower Shield, you can wield only {@filter simple weapons|items|type=simple weapon} and {@filter Light weapons|items|property=light}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shield Bulwark",
+					"entries": [
+						"You can take the {@action Utilize|XPHB} action and spend movement equal to half your {@variantrule Speed|XPHB} to unequip and plant the Tower Shield in the ground beside you. While planted, the shield grants {@variantrule Cover| XPHB| Three-Quarters Cover} to you and each other creature within 5 feet of it. While within 5 feet of the planted shield, you can take a {@variantrule Bonus Action|XPHB} to lift it and carry it again."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Leaving the Bulwark",
+					"entries": [
+						"A creature that moves more than 5 feet away from the planted shield loses its cover. If you end your turn more than 5 feet from the planted shield, it falls over unless a creature is holding it upright. Any creature  within 5 feet of the planted shield can hold it upright by using its one free object interaction on its turn. The shield stays upright until the end of that creature's next turn or until the creature moves more than 5 feet away from it. A fallen Tower Shield must be picked up and donned normally."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hit Points",
+					"entries": [
+						"A Tower Shield has 50 {@variantrule Hit Points|XPHB} for the purpose of {@variantrule Sacrifice|OTMDnD5e|Sacrificing} it."
+					]
+				}
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/ryanfp/otm.5etools-homebrew/refs/heads/main/_img/OTM5e/armor-heavy-shield_tower.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Leadball",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 0.1,
+			"value": 50,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"This small pouch of gunpowder attached to a smooth round lead ball is the proper ammunition for all simple firearms."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
+		{
+			"name": "Leadballs (10)",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 1,
+			"value": 500,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"This small pouch of gunpowder attached to a smooth round lead ball is the proper ammunition for all simple firearms."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
+		{
+			"name": "Cartridge",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 0.2,
+			"value": 150,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"A single cartridge where the charge and the bullet are packed into one jacket is the proper ammunition for most martial firearms."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
+		{
+			"name": "Cartridges (10)",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 2,
+			"value": 1500,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"A single cartridge where the charge and the bullet are packed into one jacket is the proper ammunition for most martial firearms."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
+		{
+			"name": "High Caliber Bullet",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 0.5,
+			"value": 500,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"A more advanced form of ammunition that grants increased stopping power, this bullet is used for few firearms, and is meant for more formidable foes."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
+		{
+			"name": "High Caliber Bullets (10)",
+			"source": "OTMDnD5e",
+			"type": "A|XPHB",
+			"rarity": "none",
+			"weight": 5,
+			"value": 5000,
+			"bulletFirearm": true,
+			"entries": [
+				"Ammunition is required by a weapon that has the {@itemProperty AMMO|OTMDnD5e|Ammunition} property.",
+				"A more advanced form of ammunition that grants increased stopping power, this bullet is used for few firearms, and is meant for more formidable foes."
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+		},
 		{
 			"name": "Club",
 			"source": "OTMDnD5e",
@@ -761,7 +659,7 @@
 			"name": "Dart",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 0.25,
 			"value": 5,
@@ -793,7 +691,7 @@
 			"name": "Light Crossbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 5,
 			"value": 2500,
@@ -828,7 +726,7 @@
 			"name": "Shortbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 2,
 			"value": 2500,
@@ -862,7 +760,7 @@
 			"name": "Sling",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"value": 10,
 			"weaponCategory": "simple",
@@ -1864,7 +1762,7 @@
 			"name": "Blowgun",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 1,
 			"value": 1000,
@@ -1897,7 +1795,7 @@
 			"name": "Bola",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 5,
 			"value": 300,
@@ -1922,7 +1820,7 @@
 			"name": "Greatbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weaponCategory": "martial",
 			"property": [
@@ -1965,7 +1863,7 @@
 			"name": "Hand Crossbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 3,
 			"value": 7500,
@@ -2000,7 +1898,7 @@
 			"name": "Heavy Crossbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 18,
 			"value": 5000,
@@ -2037,7 +1935,7 @@
 			"name": "Longbow",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 2,
 			"value": 5000,
@@ -2072,7 +1970,7 @@
 			"name": "Net",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 3,
 			"value": 100,
@@ -2112,7 +2010,7 @@
 			"name": "Derringer",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 2,
 			"value": 15000,
@@ -2152,7 +2050,7 @@
 			"name": "Harper",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 4,
 			"value": 20000,
@@ -2191,7 +2089,7 @@
 			"name": "Blunderbuss",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 8,
 			"value": 30000,
@@ -2232,7 +2130,7 @@
 			"name": "Arquebus",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 10,
 			"value": 25000,
@@ -2272,7 +2170,7 @@
 			"name": "Caliver",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 12,
 			"value": 30000,
@@ -2312,7 +2210,7 @@
 			"name": "Musket",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 15,
 			"value": 45000,
@@ -2322,7 +2220,7 @@
 				"AP|OTMDnD5e",
 				"CUM|OTMDnD5e",
 				"FIR|OTMDnD5e",
-				"H|OTMDnD5e",
+				"H|XPHB",
 				"RLD|OTMDnD5e",
 				"2H|XPHB"
 			],
@@ -2354,7 +2252,7 @@
 			"name": "Revolver",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 3,
 			"value": 30000,
@@ -2398,7 +2296,7 @@
 			"name": "Pepperbox",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 4,
 			"value": 50000,
@@ -2442,7 +2340,7 @@
 			"name": "Carbine",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 8,
 			"value": 60000,
@@ -2486,7 +2384,7 @@
 			"name": "Rampart",
 			"source": "OTMDnD5e",
 			"edition": "one",
-			"type": "R|XPHB",
+			"type": "R|OTMDnD5e",
 			"rarity": "none",
 			"weight": 12,
 			"value": 75000,
@@ -2495,7 +2393,7 @@
 				"AMMO|OTMDnD5e",
 				"AP|OTMDnD5e",
 				"FIR|OTMDnD5e",
-				"H|OTMDnD5e",
+				"H|XPHB",
 				{
 					"uid": "MSF|OTMDnD5e",
 					"note": "2"
@@ -2526,6 +2424,1582 @@
 			},
 			"entries": [
 				"An experimental, heavy caliber breechloading firearm, used to hunt large creatures or damage armored targets. A Rampart requires a special bullet that costs and weighs more than twice as much as an ordinary cartridge."
+			]
+		}
+	],
+	"itemType": [
+		{
+			"name": "Light Shield",
+			"abbreviation": "LS",
+			"source": "OTMDnD5e"
+		},
+		{
+			"name": "Medium Shield",
+			"abbreviation": "MS",
+			"source": "OTMDnD5e"
+		},
+		{
+			"name": "Heavy Shield",
+			"abbreviation": "HS",
+			"source": "OTMDnD5e"
+		},
+		{
+			"name": "Ranged Weapon",
+			"abbreviation": "R",
+			"source": "OTMDnD5e"
+		}
+	],
+	"itemFluff": [
+		{
+			"name": "Leadball",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Leadballs (10)",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Cartridge",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "Cartridges (10)",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "High Caliber Bullet",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		},
+		{
+			"name": "High Caliber Bullets (10)",
+			"source": "OTMDnD5e",
+			"images": [
+				{
+					"type": "image",
+					"href": {
+						"type": "external",
+						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+					}
+				}
+			]
+		}
+	],
+	"itemProperty": [
+		{
+			"name": "Reach",
+			"abbreviation": "R",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Reach",
+					"entries": [
+						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
+					]
+				}
+			]
+		},
+		{
+			"name": "Thrown",
+			"abbreviation": "T",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Thrown",
+					"entries": [
+						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
+						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ammunition",
+			"abbreviation": "AMMO",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Ammunition",
+					"entries": [
+						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
+						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aerodynamic",
+			"abbreviation": "AER",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.dmg2}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Aerodynamic",
+					"entries": [
+						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Agile",
+			"abbreviation": "AGI",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Agile",
+					"entries": [
+						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB} later on the same turn, provided you aren't holding another weapon in your other hand. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
+					]
+				}
+			]
+		},
+		{
+			"name": "Armor-Piercing",
+			"abbreviation": "AP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Armor-Piercing",
+					"entries": [
+						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
+						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
+					]
+				}
+			]
+		},
+		{
+			"name": "Attached",
+			"abbreviation": "ATT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Attached",
+					"entries": [
+						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brutal",
+			"abbreviation": "BRU",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Brutal",
+					"entries": [
+						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Concussive",
+			"abbreviation": "CONC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Concussive",
+					"entries": [
+						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
+					]
+				}
+			]
+		},
+		{
+			"name": "CQC",
+			"abbreviation": "CQC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "CQC",
+					"entries": [
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Cumbersome",
+			"abbreviation": "CUM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Cumbersome",
+					"entries": [
+						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
+					]
+				}
+			]
+		},
+		{
+			"name": "Demolitionist",
+			"abbreviation": "DEM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Demolitionist",
+					"entries": [
+						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
+					]
+				}
+			]
+		},
+		{
+			"name": "Firearm",
+			"abbreviation": "FIR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Firearm",
+					"entries": [
+						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
+						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
+					]
+				}
+			]
+		},
+		{
+			"name": "Indirect",
+			"abbreviation": "IND",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Indirect",
+					"entries": [
+						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
+					]
+				}
+			]
+		},
+		{
+			"name": "Misfire",
+			"abbreviation": "MSF",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Misfire",
+					"entries": [
+						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Parry",
+			"abbreviation": "PAR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Parry",
+					"entries": [
+						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Precise",
+			"abbreviation": "PRE",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Precise",
+					"entries": [
+						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
+					]
+				}
+			]
+		},
+		{
+			"name": "Recoil",
+			"abbreviation": "RCL",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Recoil",
+					"entries": [
+						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Reload",
+			"abbreviation": "RLD",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.reload}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Reload",
+					"entries": [
+						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
+					]
+				}
+			]
+		},
+		{
+			"name": "Returning",
+			"abbreviation": "RET",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Returning",
+					"entries": [
+						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scatter",
+			"abbreviation": "SCT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scatter",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
+						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scourge",
+			"abbreviation": "SCG",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scourge",
+					"entries": [
+						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
+					]
+				}
+			]
+		},
+		{
+			"name": "Special",
+			"abbreviation": "SP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Special",
+					"entries": [
+						"This weapon has a custom property that is detailed in this description."
+					]
+				}
+			]
+		},
+		{
+			"name": "Subtle",
+			"abbreviation": "SUB",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Subtle",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Unsportsmanlike",
+			"abbreviation": "UNS",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Unsportsmanlike",
+					"entries": [
+						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		}
+	],
+	"skill": [
+		{
+			"name": "Culture",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall the customs, laws, and etiquette of another culture, or convey simple ideas without a shared language."
+			]
+		},
+		{
+			"name": "Engineering",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall how a structure or device works, or advance a project involving building, invention, or mathematics."
+			]
+		},
+		{
+			"name": "Streetwise",
+			"source": "OTMDnD5e",
+			"ability": "cha",
+			"entries": [
+				"Find your way through the people and places of a city, such as locating a black market or getting word on a local rumor."
+			]
+		}
+	],
+	"variantrule": [
+		{
+			"name": "Skill: Acrobatics",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Dexterity",
+				"{@b Specialties:} balancing, tumbling, parkour, escape artistry, swinging, contortion, landing safely",
+				"{@b Description:} An Acrobatics check allows you to perform gymnastic feats such as rolling under a closing gate, swinging across a chasm on a rope, or keeping your balance on a narrow ledge.",
+				"{@b Other Abilities:} You might use Strength to perform acrobatics while carrying a heavy burden, Constitution to do so against a heavy wind, or any other ability score as circumstances warrant.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Keep balance on a gently rocking surface; hop a low gap with room to spare."
+						],
+						[
+							"10",
+							"Maneuver quickly through a light crowd; rappel safely down a rope."
+						],
+						[
+							"15",
+							"Do a standing flip; keep balance in a sudden jolt (explosion shockwave, vehicle swerve)."
+						],
+						[
+							"20",
+							"Contort into a space too narrow for comfort; swing from a chandelier to clear a hazard."
+						],
+						[
+							"25",
+							"Cross a violently shifting surface (collapsing catwalk, bucking airship rigging) without falling."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Animal Handling",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Wisdom",
+				"{@b Specialties:} calming animals, riding, herding, training cues, reading animal moods, driving, farming",
+				"{@b Description:} Animal Handling reflects your ability to read, calm, train, or direct beasts and similar creatures using body language, timing, and practical technique. It's used to keep mounts steady under stress, interpret warning signs before a bite, manage herds, and teach simple behaviors. It doesn't replace magic or long-term training, but it can prevent panic, earn trust, and create safe openings when dealing with animals in the moment.",
+				"{@b Other Abilities:} You might use Strength to keep a powerful mount under control, Constitution to drive a herd through a long day on the trail, or Charisma to earn the trust of a wary creature.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Calm a skittish pet; keep a trained mount from fidgeting."
+						],
+						[
+							"10",
+							"Control a mount at a fast pace; calm a startled animal after a loud noise."
+						],
+						[
+							"15",
+							"Keep a mount steady in battle; safely handle an unfamiliar but non-hostile beast."
+						],
+						[
+							"20",
+							"De-escalate an aggressive animal without harming it; guide a panicked herd away from danger."
+						],
+						[
+							"25",
+							"Safely approach and redirect a dangerous, stressed creature in a chaotic environment."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Arcana",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} magical theory, spellcraft, eldritch symbols, aberrations, constructs, detection, dragons, elementals, fey, forbidden knowledge, monstrosities, oozes, the planes, magic items (identification clues)",
+				"{@b Description:} Arcana measures your knowledge of magic and magical creatures. It can also be used to sense whether an area has magical qualities. Use it to recall facts about the schools of magic, recognize ritual components, interpret arcane inscriptions, and reason through magical cause-and-effect.",
+				"{@b Other Abilities:} You might use Dexterity to trace a complicated magical rune, or Wisdom to read very carefully and protect your sanity while interpreting forbidden eldritch secrets.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Recognize obvious magical phenomena; tell arcane magic from divine-like miracles by signs."
+						],
+						[
+							"10",
+							"Recall common runes and wards; identify a common magical tradition by paraphernalia."
+						],
+						[
+							"15",
+							"Diagnose the likely school behind an effect; identify a ritual's purpose from partial notes."
+						],
+						[
+							"20",
+							"Infer a spell's function from its components and diagram; parse layered wards or binding circles."
+						],
+						[
+							"25",
+							"Deduce a rare interaction between planar forces; reverse-engineer a complex arcane device's intent."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Athletics",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Strength",
+				"{@b Specialties:} climbing, jumping, swimming, grappling, lifting, shoving, breaking objects, running, throwing, endurance feats",
+				"{@b Description:} You make an Athletics check to perform unusually difficult feats of swimming, running, climbing, or jumping.",
+				"{@b Other Abilities:} You might use Dexterity to climb a smooth wall for a short distance or to jump onto a moving creature, Constitution to perform an athletic activity for more than a minute, or Intelligence to keep track of opposing players in a complex sport.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Climb a knotted rope; jump a small gap with a run-up."
+						],
+						[
+							"10",
+							"Swim in choppy water; climb a rough wall with good handholds."
+						],
+						[
+							"15",
+							"Hold position against a strong current; force open a stuck door quietly."
+						],
+						[
+							"20",
+							"Climb a slick surface in the rain; make a difficult leap while encumbered or under fire."
+						],
+						[
+							"25",
+							"Perform a heroic feat of strength (hold a collapsing beam, scale a near-sheer face quickly)."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Culture",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} etiquette, laws, linguistics, regional goods, courtly manners",
+				"{@b Description:} A Culture check allows you to know the customs, laws, trade in regional products, and etiquette of cultures other than your own (you're presumed to know about your own culture and background without requiring an ability check). You can also use Culture to communicate simple concepts with creatures whose language you don't know.",
+				"{@b Other Abilities:} You might use Wisdom to avoid social blunders or Dexterity to perform an unfamiliar dance.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Know common greetings and titles; recognize a major public holiday or symbol."
+						],
+						[
+							"10",
+							"Behave appropriately in a new district or culture; follow basic civic procedure without offense."
+						],
+						[
+							"15",
+							"Identify a subtle taboo; interpret a formal exchange; know which institution handles a problem."
+						],
+						[
+							"20",
+							"Navigate elite etiquette convincingly; exploit a custom or loophole to avoid repercussions."
+						],
+						[
+							"25",
+							"Thread a high-stakes cultural minefield flawlessly while hiding your true affiliation and intent."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Deception",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Charisma",
+				"{@b Specialties:} lying, disguise behavior, misdirection, boasting, ciphers, concealing emotions, mimicry",
+				"{@b Description:} The Deception skill is used when you lie, mislead, or hide the truth, whether verbally or otherwise.",
+				"{@b Other Abilities:} You might use Intelligence to compose a cipher or Constitution to conceal the effect of a wound or attack.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Tell a simple lie to a {@variantrule Friendly [Attitude]|XPHB|Friendly}, distracted listener."
+						],
+						[
+							"10",
+							"Pass a basic bluff; hide minor wrongdoing in casual conversation."
+						],
+						[
+							"15",
+							"Maintain a believable cover during questioning; convincingly conceal a motive in negotiation."
+						],
+						[
+							"20",
+							"Sell a complex false narrative to suspicious officials; impersonate a role believably for a scene."
+						],
+						[
+							"25",
+							"Survive a prolonged interrogation by an expert; keep multiple parties believing conflicting stories."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Engineering",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} architecture, mechanisms, materials, mathematics, chemistry, explosives, gadgetry, mechanical traps, siegecraft, infrastructure systems",
+				"{@b Description:} Engineering measures applied knowledge of construction, invention, mechanisms, and materials: bridges and beams, gears and locks, traps and countermeasures, chemical processes, and industrial systems. It's used to diagnose structural weaknesses, design solutions under constraints, and understand how complex devices function (and fail). An Engineering check allows you to know a fact or advance a project involving  building, invention, or mathematics.",
+				"{@b Other Abilities:} You might use Dexterity to construct a tiny device or Strength to build a wall without assistance.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Recognize a simple mechanism (pulley, valve, counterweight); spot obvious poor construction."
+						],
+						[
+							"10",
+							"Identify basic structural danger; understand a straightforward trap mechanism's purpose."
+						],
+						[
+							"15",
+							"Build or repair a simple device from available parts; find a practical weak point in a small structure."
+						],
+						[
+							"20",
+							"Diagnose a complex system failure quickly; plan a safe bypass or controlled demolition point."
+						],
+						[
+							"25",
+							"Improvise a sophisticated mechanism that reliably works without proper facilities or schematics."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: History",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} arts, empires, genealogy, legends, wars, archaeology, historical figures",
+				"{@b Description:} History reflects your ability to recall and contextualize the past: events, empires, migrations, conflicts, and the long chains of cause-and-effect that made the present.",
+				"{@b Other Abilities:} You might use Wisdom to judge which parts of a legend ring true, or Charisma to recall the lineage and reputation of a noble house.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Recall a famous event or well-known historical figure; recognize a common old emblem."
+						],
+						[
+							"10",
+							"Know major facts about a region's past; place a ruin within a broad era or conflict."
+						],
+						[
+							"15",
+							"Recall details of a lesser-known treaty or faction; identify a noble line or old border marker."
+						],
+						[
+							"20",
+							"Connect disparate clues into a historical explanation; identify an obscure relic's cultural origin."
+						],
+						[
+							"25",
+							"Reconstruct a hidden history from fragmentary evidence; predict consequences based on precedent."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Insight",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Wisdom",
+				"{@b Specialties:} detecting lies, reading emotions, sensing motives, social prediction",
+				"{@b Description:} Insight is your ability to read people: interpret body language, tone, micro-reactions, and the emotional context behind words. It can be used to read a creature's intentions or motives.",
+				"{@b Other Abilities:} You might use Dexterity to interrupt an enemy's sudden action or Strength when squeezing an object to see how hard it will be to break.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Tell if someone is nervous or relaxed; notice obvious anger or fear."
+						],
+						[
+							"10",
+							"Read basic intentions in conversation; tell when someone is withholding something small."
+						],
+						[
+							"15",
+							"Spot a practiced lie by behavior; identify someone's real leverage or concern in a negotiation."
+						],
+						[
+							"20",
+							"Dissect layered motives in a political scene; notice subtle manipulation in a persuasive pitch."
+						],
+						[
+							"25",
+							"Read a seasoned operator in real time; predict a group's next social move from a few cues."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Intimidation",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Charisma",
+				"{@b Specialties:} authority, coercion, ferocity, interrogation, subtle threats, weapon displays",
+				"{@b Description:} Intimidation measures your ability to influence behavior through fear, pressure, or overwhelming authority. You make an Intimidation check to alter someone's behavior by frightening or threatening them. A single Intimidation check can also be used as part of an interrogation, though further checks rarely offer different results. The GM sets the DC of the check based on the target's bravery and the circumstances of the check; some creatures can't be intimidated.",
+				"{@b Other Abilities:} Strength might be used for physical threats. You might use Wisdom to discern a creature's weak point, and a spellcaster might use their spellcasting ability to summon frightening energies.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Scare a timid bully; shut down petty harassment with a glare."
+						],
+						[
+							"10",
+							"Make a minor thug back off; get quick cooperation from someone already uncertain."
+						],
+						[
+							"15",
+							"Force a reluctant guard to hesitate; cow a hostile witness into talking."
+						],
+						[
+							"20",
+							"Break a hardened opponent's nerve in the moment; compel action despite real risk."
+						],
+						[
+							"25",
+							"Intimidate a powerful figure with significant protections—without immediately triggering retaliation."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Investigation",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} searching, deduction, patterns, puzzle-solving, appraisal, deciphering, forensics, research, trapfinding",
+				"{@b Description:} Investigation is careful reasoning applied to evidence. It's used for actively searching, looking for clues, gathering information, experimentation, and research.",
+				"{@b Other Abilities:} You might use Wisdom to intuit which tomes and books in a library will be the most efficacious.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Find an obvious clue in a tidy room; notice a mismatched detail when searching."
+						],
+						[
+							"10",
+							"Search a desk thoroughly; identify a likely hiding spot; spot a simple forgery detail."
+						],
+						[
+							"15",
+							"Reconstruct a basic timeline from clues; identify a trap trigger after careful study."
+						],
+						[
+							"20",
+							"Solve a layered mystery with multiple red herrings; find a well-concealed compartment."
+						],
+						[
+							"25",
+							"Prove a sophisticated conspiracy from fragmentary evidence; outthink an expert cover-up."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Medicine",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Wisdom",
+				"{@b Specialties:} anatomy, animals, autopsy, diseases, first aid, herbalism, poisons",
+				"{@b Description:} You can make a Medicine check to stabilize a dying creature, treat or diagnose a disease or poison, or determine a cause of death.",
+				"{@b Other Abilities:} You might use Intelligence to diagnose a rare poison or Constitution to nurse someone through a lengthy and dangerous illness.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Apply basic first aid; recognize a common illness or simple injury."
+						],
+						[
+							"10",
+							"Stabilize a dying creature; correctly treat a typical wound or infection."
+						],
+						[
+							"15",
+							"Diagnose a rare disease's likely cause; treat a complex injury without proper facilities."
+						],
+						[
+							"20",
+							"Identify an exotic toxin by symptoms; perform effective triage in chaotic conditions."
+						],
+						[
+							"25",
+							"Save a life under extreme constraints; diagnose a baffling condition with minimal evidence."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Nature",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} astronomy, beast lore, ecosystems, farming, fey, natural hazards, plant lore, weather",
+				"{@b Description:} The Nature skill measures your knowledge of natural terrains, beasts, plants, and hazards. It can also be used to sense whether a creature is the product of this world or of another plane of existence. Unlike Survival, the Nature skill doesn't necessarily imply practical experience with a phenomenon.",
+				"{@b Other Abilities:} You might use Wisdom to recognize a hazard or Charisma to bring calm to an errant elemental presence disrupting an abandoned druid grove (or other place of great natural power).",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Identify common animals or plants; know typical weather for the season."
+						],
+						[
+							"10",
+							"Recall basic facts about a monster's habitat; identify a common natural hazard."
+						],
+						[
+							"15",
+							"Identify a rare plant or spoor; predict local weather shift from signs."
+						],
+						[
+							"20",
+							"Recall obscure ecological facts; identify an exotic creature's behavior pattern or vulnerability."
+						],
+						[
+							"25",
+							"Diagnose an unnatural ecological event's likely cause; deduce a creature from subtle traces alone."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Perception",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Wisdom",
+				"{@b Specialties:} farsight, invisible objects, listening, scent",
+				"{@b Description:} Perception measures your ability to notice something that's easy to miss, using a combination of what you are able to see, hear, or otherwise sense.",
+				"{@b Other Abilities:} You might use Constitution for a long stretch of sentinel duty, or Intelligence to pick up on changes in the stonework deeper in a dungeon.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Notice obvious movement; hear a nearby conversation if it isn't concealed."
+						],
+						[
+							"10",
+							"Spot a hidden lever in plain clutter; notice someone tailing you in a sparse street."
+						],
+						[
+							"15",
+							"Hear soft footsteps through a door; notice a well-hidden detail in a busy scene."
+						],
+						[
+							"20",
+							"Detect an expert ambush setup; spot a concealed sniper position under pressure."
+						],
+						[
+							"25",
+							"Notice a single \"wrong\" detail in a masterful disguise/scene; detect near-imperceptible threats."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Performance",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Charisma",
+				"{@b Specialties:} acting, composing, crowd control, dancing, distraction, fine art, singing, speaking, stagecraft, writing",
+				"{@b Description:} Performance is your ability to command attention and shape emotion through entertainment, presentation, and artistry. A Performance check allows you to entertain an audience with singing, acting, or the like. It also allows you to write or compose music, literature, or other artistic endeavors to entertain future audiences.",
+				"{@b Other Abilities:} Writing, composing, or painting might instead use Intelligence or Wisdom. A display of martial prowess might require Dexterity or Strength.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Entertain a friendly audience; perform a simple routine without mistakes."
+						],
+						[
+							"10",
+							"Hold attention in a noisy venue; make a small crowd laugh or listen."
+						],
+						[
+							"15",
+							"Create a credible distraction; win over a skeptical room; perform under mild danger."
+						],
+						[
+							"20",
+							"Shift the mood of a tense crowd; perform flawlessly under high pressure or scrutiny."
+						],
+						[
+							"25",
+							"Captivate an elite audience or hostile crowd; create a performance that becomes local legend overnight."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Persuasion",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Charisma",
+				"{@b Specialties:} bribery, flattery, leadership, negotiation, peacemaking",
+				"{@b Description:} You make a Persuasion check to convince or influence someone through logic, flattery, or negotiation (unlike a Deception check, a Persuasion check is made in some degree of good faith). The GM sets the DC of the Persuasion check based on what you're asking for and how the target feels about you; some persuasion attempts may be impossible.",
+				"{@b Other Abilities:} Wisdom might be used for gauging what offers would sway a creature, or Intelligence if it is a matter entirely about logic.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Get a {@variantrule Friendly [Attitude]|XPHB|Friendly} person to do a small favor; smooth a minor misunderstanding."
+						],
+						[
+							"10",
+							"Negotiate a reasonable discount; convince an {@variantrule Indifferent [Attitude]|XPHB|Indifferent} NPC to share basic info."
+						],
+						[
+							"15",
+							"Secure cooperation from someone reluctant; broker a small compromise between rivals."
+						],
+						[
+							"20",
+							"Win support in a high-stakes negotiation; sway an official against their default stance."
+						],
+						[
+							"25",
+							"Forge a major alliance, defuse a crisis publicly, or flip a committed opponent to your cause."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Religion",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Intelligence",
+				"{@b Specialties:} alignment, celestials, cults, fiends, holy symbols, gods, morality, prophecy, rites and doctrine, undead",
+				"{@b Description:} Religion measures your knowledge of gods, religions, rites, and systems of morality. You can also try to use it to sense if a place, person, or object tends toward Good or Evil, or has a holy or unholy aura.",
+				"{@b Other Abilities:} Wisdom is used for sensing alignment and determining whether an action is moral according to a particular philosophy. Charisma can be used for preaching.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Recognize a major deity's symbol; know common holy days and basic customs."
+						],
+						[
+							"10",
+							"Recall common rites and prayers; identify typical cult trappings and warnings."
+						],
+						[
+							"15",
+							"Identify an obscure saint/sect; know proper procedure in a sensitive sacred setting."
+						],
+						[
+							"20",
+							"Interpret layered religious symbolism; identify a rare heresy or forbidden rite accurately."
+						],
+						[
+							"25",
+							"Deduce a secret cult's theology from subtle signs; reconstruct a lost rite from fragments."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Sleight of Hand",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Dexterity",
+				"{@b Specialties:} distraction, pickpocketing, legerdemain",
+				"{@b Description:} You make a Sleight of Hand check to perform legerdemain, pick a pocket, hide an object on another creature, make a concealed hand signal, or otherwise deceive the eyes with feats of agility.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Palm a small object when no one is watching closely; do a simple card trick."
+						],
+						[
+							"10",
+							"Conceal a small item during a casual pat-down; lift something from a distracted target."
+						],
+						[
+							"15",
+							"Pickpocket a wary target; cheat at a game under observation."
+						],
+						[
+							"20",
+							"Plant an item on someone in a crowd; conceal a complex gesture under scrutiny."
+						],
+						[
+							"25",
+							"Pull off a high-risk swap in a silent, tense room without anyone noticing."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Stealth",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Dexterity",
+				"{@b Specialties:} anonymity, camouflage, casing",
+				"{@b Description:} Stealth is used to hide, move quietly, or otherwise avoid notice.",
+				"{@b Other Abilities:} Constitution might be used for staying still for a very long time, Intelligence for casing out an unfrequented route, and Charisma for blending anonymously into a crowd.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Hide in obvious cover in dim light; move quietly across soft ground."
+						],
+						[
+							"10",
+							"Sneak past inattentive guards; shadow someone in a moderately busy street."
+						],
+						[
+							"15",
+							"Move silently across creaky flooring; hide in a guarded area with decent cover."
+						],
+						[
+							"20",
+							"Slip through tight security timing; remain unseen while close to alert enemies."
+						],
+						[
+							"25",
+							"Infiltrate a highly monitored location or tail a professional without being detected."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Streetwise",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Charisma",
+				"{@b Specialties:} leads, contacts, favors, local networks, underworld etiquette, black markets, gangs, safe routes",
+				"{@b Description:} The Streetwise skill allows you to navigate the social and physical landscape of urban environments, such as finding a black market dealer, knowing which neighborhoods to avoid after dark, identifying gang signs or territorial markers, or tracking down a person of interest through word of mouth and local contacts.",
+				"{@b Other Abilities:} You might use Intelligence to recall the layout of a city's sewer system or the hierarchy of a thieves' guild, Wisdom to read the mood of a crowd or sense an ambush in an alleyway, or Constitution to survive and remain alert during long nights spent working contacts in dangerous districts.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Know which part of town to avoid after dark; find a common tavern or inn frequented by locals rather than travelers."
+						],
+						[
+							"10",
+							"Gather a useful rumor in a few hours; track down a fence willing to buy or sell questionable goods; identify gang territory by graffiti, signals, or local behavior."
+						],
+						[
+							"15",
+							"Arrange a discreet meeting with a mid-level criminal contact in an unfamiliar city; navigate a sewer or rooftop route to bypass a guarded district."
+						],
+						[
+							"20",
+							"Gain an audience with a local crime boss or guild leader without an introduction; uncover details of an ongoing criminal operation through street-level contacts alone."
+						],
+						[
+							"25",
+							"Operate safely and unnoticed within a hostile underworld for an extended period; identify the hidden power structure of a city's criminal organizations after only a few days on the ground."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Skill: Survival",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"{@b Ability:} Wisdom",
+				"{@b Specialties:} dungeoneering, foraging, hunting, tracking, wayfinding",
+				"{@b Description:} The Survival skill allows you to perform the tasks necessary to thrive in the wilderness: hunting, tracking, avoiding natural hazards, and traveling without getting lost (unlike Nature, a Survival check     doesn't imply knowledge of the trouble you're avoiding or tracking).",
+				"{@b Other Abilities:} You might use Constitution to weather a storm or Intelligence to follow a route marked on an old map.",
+				{
+					"type": "table",
+					"caption": "Example Checks",
+					"colLabels": [
+						"DC",
+						"Situation (examples)"
+					],
+					"colStyles": [
+						"col-2 text-center",
+						"col-10"
+					],
+					"rows": [
+						[
+							"5",
+							"Follow obvious tracks; find basic shelter in mild conditions."
+						],
+						[
+							"10",
+							"Forage enough food for a day; navigate familiar wild terrain without getting lost."
+						],
+						[
+							"15",
+							"Track in poor conditions; find safe camp in harsh weather; avoid common natural hazards."
+						],
+						[
+							"20",
+							"Navigate featureless terrain; track a target that's actively trying to hide its trail."
+						],
+						[
+							"25",
+							"Keep a group alive through extreme conditions with minimal supplies and no safe refuge."
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Damage Reduction",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"When you take damage of a type specified by the feature granting Damage Reduction, you reduce that damage by an amount equal to your Proficiency Bonus."
+			]
+		},
+		{
+			"name": "Heat",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"Every firearm has a Heat score, which starts at 0 and increases through the {@itemProperty Misfire|OTMDnD5e} property.",
+				{
+					"type": "entries",
+					"name": "Overheating",
+					"entries": [
+						"When you make an {@variantrule Attack Roll|XPHB} and the number on the d20 is less than or equal to the weapon's Heat value, the firearm Overheats. When a firearm overheats, the attack misses and the firearm can't be fired again until it's cooled."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Cooling",
+					"entries": [
+						"As a {@action Utilize|XPHB} action, you or a willing creature within 5 feet of you that has proficiency with Firearms or {@item Gunsmith's Tools|OTMDnD5e} can cool a firearm, reducing its Heat to 0. You can cool a firearm at any time, not only after it overheats."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Wear",
+					"entries": [
+						"Each time an overheated firearm is cooled, its damage dice decrease by one size (for example, 2d10 becomes 2d8, and 1d12 becomes 1d10). If its damage dice would decrease below d4, the firearm breaks instead (see \"Broken Firearms\").",
+						{
+							"type": "entries",
+							"name": "Cleaning",
+							"entries": [
+								"A creature that has proficiency with Firearms or {@item Gunsmith's Tools|OTMDnD5e} can spend 1 hour cleaning a worn firearm, which returns its damage dice to normal. No ability check is required, and this can be done during a {@variantrule Short Rest|XPHB}."
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Broken Firearms",
+					"entries": [
+						"A broken firearm can't be used until it's repaired. A creature that has proficiency with Firearms or {@item Gunsmith's Tools|OTMDnD5e} can spend 1 hour repairing it and then make a DC 15 Intelligence ({@skill Engineering|OTMDnD5e}) check. On a success, the firearm is repaired and its damage dice return to normal. On a failure, the firearm can't be repaired in the field and must be taken to a gunsmith."
+					]
+				}
+			]
+		},
+		{
+			"name": "Sacrifice",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"When a creature scores a {@variantrule Critical Hit|XPHB} against you, you can take a {@variantrule Reaction|XPHB} after the damage is rolled to Sacrifice a {@item Shield|XPHB} that is granting you its AC bonus. The Shield absorbs the attack's damage, up to its current {@variantrule Hit Points|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Absorbing Damage",
+					"entries": [
+						"Subtract the attack's damage from the Shield's Hit Points. If the Shield absorbs all of the damage, you take none. If the damage exceeds the Shield's Hit Points, the Shield drops to 0 Hit Points and breaks, and you take the remaining damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shield Hit Points",
+					"entries": [
+						"A Shield's Hit Points are determined by its category, as shown in the Shield Hit Points table. Damage to a Shield remains until it's repaired.",
+						{
+							"type": "table",
+							"caption": "Shield Hit Points",
+							"colLabels": [
+								"Shield Type",
+								"Examples",
+								"Hit Points"
+							],
+							"colStyles": [
+								"col-3 text-left",
+								"col-6 text-left",
+								"col-3 text-center"
+							],
+							"rows": [
+								[
+									"Light",
+									"{@item Buckler|OTMDnD5e}",
+									"10"
+								],
+								[
+									"Medium",
+									"{@item Shield|OTMDnD5e}",
+									"25"
+								],
+								[
+									"Heavy",
+									"{@item Tower Shield|OTMDnD5e}",
+									"50"
+								]
+							]
+						},
+						"A magic Shield adds 10 Hit Points for each point of its bonus to AC (for example, a {@item +1 Shield|XDMG} has 35 Hit Points)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Broken Shields",
+					"entries": [
+						"A broken Shield doesn't grant its AC bonus and can't be Sacrificed until it's repaired."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Repairing Shields",
+					"entries": [
+						"A creature that has proficiency with {@item Smith's Tools|XPHB} or {@item Woodcarver's Tools|XPHB} can spend 1 hour mending a damaged Shield, which restores all of its Hit Points. No ability check is required, and this can be done during a {@variantrule Short Rest|XPHB}.",
+						"Repairing a broken Shield also takes 1 hour, but it requires a successful DC 15 check with those tools. On a failure, the Shield can't be repaired in the field and must be taken to a smith."
+					]
+				}
 			]
 		}
 	]
