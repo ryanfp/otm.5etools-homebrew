@@ -2549,7 +2549,7 @@
 			"name": "Thrown",
 			"abbreviation": "T",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
 			"entries": [
 				{
 					"type": "entries",
@@ -2565,7 +2565,7 @@
 			"name": "Ammunition",
 			"abbreviation": "AMMO",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
 			"entries": [
 				{
 					"type": "entries",
@@ -3382,7 +3382,7 @@
 						],
 						[
 							"25",
-							"Intimidate a powerful figure with significant protections—without immediately triggering retaliation."
+							"Intimidate a powerful figure with significant protections\u2014without immediately triggering retaliation."
 						]
 					]
 				}
