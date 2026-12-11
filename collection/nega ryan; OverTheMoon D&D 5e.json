@@ -5,6 +5,8 @@
 				"json": "OTMDnD5e",
 				"abbreviation": "OTM5e",
 				"full": "OverTheMoon D&D 5e",
+				"color": "0C8B97",
+				"colorNight": "28DEED",
 				"url": "https://overthemoondnd.com/home",
 				"authors": [
 					"nega_ryan"
@@ -16,10 +18,8 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1795921670,
+		"dateLastModified": 1796971088,
 		"edition": "one",
-		"color": "0C8B97",
-		"colorNight": "28DEED",
 		"spellSchools": {
 			"BM": {
 				"full": "Biomancy",
@@ -32,7 +32,7 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "6ebaf0cde6"
+		"_dateLastModifiedHash": "79cc2031e4"
 	},
 	"baseitem": [
 		{
@@ -214,6 +214,377 @@
 			}
 		},
 		{
+			"name": "Padded Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "LA|XPHB",
+			"rarity": "none",
+			"weight": 10,
+			"value": 500,
+			"ac": 11,
+			"armor": true,
+			"stealth": true,
+			"entries": [
+				"Padded armor consists of quilted layers of cloth and batting."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Padded Armor.webp"
+						},
+						"width": 358,
+						"height": 393,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Leather Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "LA|XPHB",
+			"rarity": "none",
+			"weight": 10,
+			"value": 1000,
+			"ac": 11,
+			"armor": true,
+			"entries": [
+				"The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Leather Armor.webp"
+						},
+						"width": 343,
+						"height": 372,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Studded Leather Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "LA|XPHB",
+			"rarity": "none",
+			"weight": 13,
+			"value": 3500,
+			"ac": 12,
+			"armor": true,
+			"entries": [
+				"Made from tough but flexible leather, studded leather is reinforced with close-set rivets or spikes."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Studded Leather Armor.webp"
+						},
+						"width": 370,
+						"height": 323,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Hide Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "MA|XPHB",
+			"rarity": "none",
+			"weight": 10,
+			"value": 1000,
+			"ac": 12,
+			"acSpecial": "+ Dex or Str (max 2)",
+			"armor": true,
+			"entries": [
+				"This crude armor consists of thick furs and pelts. It is commonly worn by barbarian tribes, evil humanoids, and other folk who lack access to the tools and materials needed to create better armor."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Hide Armor.webp"
+						},
+						"width": 347,
+						"height": 507,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Chain Shirt",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "MA|XPHB",
+			"rarity": "none",
+			"weight": 20,
+			"value": 4500,
+			"ac": 13,
+			"acSpecial": "+ Dex or Str (max 2)",
+			"armor": true,
+			"entries": [
+				"Made of interlocking metal rings, a chain shirt is worn between layers of clothing or leather. This armor offers modest protection to the wearer's upper body and allows the sound of the rings rubbing against one another to be muffled by outer layers."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Chain Shirt.webp"
+						},
+						"width": 329,
+						"height": 371,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Scale Mail",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "MA|XPHB",
+			"rarity": "none",
+			"weight": 25,
+			"value": 4000,
+			"ac": 14,
+			"acSpecial": "+ Dex or Str (max 2)",
+			"armor": true,
+			"strength": "9",
+			"stealth": true,
+			"entries": [
+				"This armor consists of a coat and leggings (and perhaps a separate skirt) of leather covered with overlapping pieces of metal, much like the scales of a fish. The suit includes gauntlets."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Scale Mail.webp"
+						},
+						"width": 381,
+						"height": 452,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Breastplate",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "MA|XPHB",
+			"rarity": "none",
+			"weight": 30,
+			"value": 30000,
+			"ac": 14,
+			"acSpecial": "+ Dex or Str (max 2)",
+			"armor": true,
+			"strength": "11",
+			"entries": [
+				"This armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Breastplate.webp"
+						},
+						"width": 323,
+						"height": 309,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Half Plate Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "MA|XPHB",
+			"rarity": "none",
+			"weight": 40,
+			"value": 65000,
+			"ac": 15,
+			"acSpecial": "+ Dex or Str (max 2)",
+			"armor": true,
+			"strength": "11",
+			"stealth": true,
+			"entries": [
+				"Half plate consists of shaped metal plates that cover most of the wearer's body. It does not include leg protection beyond simple greaves that are attached with leather straps."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Half Plate Armor.webp"
+						},
+						"width": 315,
+						"height": 392,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Ring Mail",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "HA|XPHB",
+			"rarity": "none",
+			"weight": 35,
+			"value": 3500,
+			"ac": 13,
+			"acSpecial": "+ Str (max 2)",
+			"armor": true,
+			"strength": "11",
+			"stealth": true,
+			"entries": [
+				"This armor is leather armor with heavy rings sewn into it. The rings help reinforce the armor against blows from swords and axes. Ring mail is inferior to chain mail, and it's usually worn only by those who can't afford better armor."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Ring Mail.webp"
+						},
+						"width": 390,
+						"height": 538,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Chain Mail",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "HA|XPHB",
+			"rarity": "none",
+			"weight": 50,
+			"value": 7500,
+			"ac": 15,
+			"acSpecial": "+ Str (max 2)",
+			"armor": true,
+			"strength": "13",
+			"stealth": true,
+			"entries": [
+				"Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Chain Mail.webp"
+						},
+						"width": 397,
+						"height": 472,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Splint Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "HA|XPHB",
+			"rarity": "none",
+			"weight": 55,
+			"value": 25000,
+			"ac": 15,
+			"acSpecial": "+ Str (max 3)",
+			"armor": true,
+			"strength": "15",
+			"stealth": true,
+			"entries": [
+				"This armor is made of narrow vertical strips of metal riveted to a backing of leather that is worn over cloth padding. Flexible chain mail protects the joints."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Splint Armor.webp"
+						},
+						"width": 352,
+						"height": 383,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Plate Armor",
+			"source": "OTMDnD5e",
+			"edition": "one",
+			"type": "HA|XPHB",
+			"rarity": "none",
+			"weight": 60,
+			"value": 120000,
+			"ac": 16,
+			"acSpecial": "+ Str (max 3)",
+			"armor": true,
+			"strength": "15",
+			"stealth": true,
+			"entries": [
+				"Plate consists of shaped, interlocking metal plates to cover the entire body. A suit of plate includes gauntlets, heavy leather boots, a visored helmet, and thick layers of padding underneath the armor. Buckles and straps distribute the weight over the body."
+			],
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "items/XPHB/Plate Armor.webp"
+						},
+						"width": 439,
+						"height": 1078,
+						"credit": "Polar Engine"
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
 			"name": "Leadball",
 			"source": "OTMDnD5e",
 			"type": "A|XPHB",
@@ -228,6 +599,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "Leadball",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -245,6 +629,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "Leadballs (10)",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -262,6 +659,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "Cartridge",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -279,6 +689,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "Cartridges (10)",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -296,6 +719,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "High Caliber Bullet",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -313,6 +749,19 @@
 			"miscTags": [
 				"CNS"
 			],
+			"fluff": {
+				"name": "High Caliber Bullets (10)",
+				"source": "OTMDnD5e",
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
+						}
+					}
+				]
+			},
 			"foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
 		},
 		{
@@ -2449,495 +2898,1692 @@
 			"source": "OTMDnD5e"
 		}
 	],
-	"itemFluff": [
+	"condition": [
 		{
-			"name": "Leadball",
+			"name": "Baned",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Baned condition, you experience the following effect.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Hindered",
+							"entries": [
+								"You have a {@variantrule Bonus Die|OTMDnD5e|Bane Die} on attack rolls and saving throws."
+							]
+						}
+					]
 				}
 			]
 		},
 		{
-			"name": "Leadballs (10)",
+			"name": "Bleeding",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Bleeding condition, you experience the following effects.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Lingering Damage",
+							"entries": [
+								"You take Slashing damage equal to the amount in parentheses at the start of each of your turns, such as 1d4 for Bleeding (1d4). If you gain this condition again with a different amount, the higher amount takes precedence."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Staunched Healing",
+							"entries": [
+								"Healing you receive is halved. If a single source of healing restores {@variantrule Hit Points|XPHB} equal to or greater than the highest number the condition's damage can roll (such as 12 for Bleeding (2d6)), the condition ends. If another condition or effect reduces the amount of healing you receive, the larger reduction takes precedence."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"At the end of each of your turns, you can make a DC 15 Fortitude saving throw, ending the condition on yourself on a success. The condition also ends if you, or a creature within 5 feet of you, takes an action to succeed on a DC 15 Wisdom ({@skill Medicine|XPHB}) check, or if you drop to 0 Hit Points."
+							]
+						}
+					]
 				}
 			]
 		},
 		{
-			"name": "Cartridge",
+			"name": "Blessed",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Blessed condition, you experience the following effect.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Favored",
+							"entries": [
+								"You have a {@variantrule Bonus Die|OTMDnD5e|Boon Die} on attack rolls and saving throws."
+							]
+						}
+					]
 				}
 			]
 		},
 		{
-			"name": "Cartridges (10)",
+			"name": "Blinded",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Blinded condition, you experience the following effects.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Can't See",
+							"entries": [
+								"You can't see and automatically fail any ability check that requires sight."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"{@action Attack|XPHB} rolls against you have {@variantrule Advantage|XPHB}, and your attack rolls have {@variantrule Disadvantage|XPHB}."
+							]
+						}
+					]
 				}
 			]
 		},
 		{
-			"name": "High Caliber Bullet",
+			"name": "Burning",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Burning condition, you experience the following effects.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Burning Damage",
+							"entries": [
+								"You take Fire damage equal to the amount in parentheses at the start of each of your turns, such as 1d4 for Burning (1d4). If you gain this condition again with a different amount, the higher amount takes precedence."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Hard to Miss",
+							"entries": [
+								"You shed {@variantrule Bright Light|XPHB} in a 10-foot radius and {@variantrule Dim Light|XPHB} for an additional 10 feet, and you have {@variantrule Disadvantage|XPHB} on Dexterity ({@skill Stealth|XPHB}) checks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Transferring Fire",
+							"entries": [
+								"If you're Burning and you successfully grapple another creature, that creature also gains the Burning condition at the same damage level."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"You can take an action to end the condition on yourself, or another creature within 5 feet of you can take an action or a {@variantrule Bonus Action|XPHB} to end it. You can also drop {@condition Prone|OTMDnD5e} and forgo all your movement to end the condition. The condition also ends if you gain the {@condition Wet|OTMDnD5e} condition or are submerged in water or a similar smothering fluid. A means of dousing flame at range, such as the {@spell control flames|XGE} spell, can also end it."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Magical Fire",
+							"entries": [
+								"If a magical effect gave you this condition, that effect can limit how the condition ends. For example, fire from the {@spell immolation|XGE} spell ends only when the spell ends."
+							]
+						}
+					]
 				}
 			]
 		},
 		{
-			"name": "High Caliber Bullets (10)",
+			"name": "Charmed",
 			"source": "OTMDnD5e",
-			"images": [
+			"entries": [
+				"While you have the Charmed condition, you experience the following effects.",
 				{
-					"type": "image",
-					"href": {
-						"type": "external",
-						"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/00-014.firearm-ammunition.webp"
-					}
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Can't Harm the Charmer",
+							"entries": [
+								"You can't attack the charmer or target the charmer with damaging abilities or {@variantrule Magical Effect|XPHB|magical effects}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Social Advantage",
+							"entries": [
+								"The charmer has {@variantrule Advantage|XPHB} on any ability check to interact with you socially."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Confused",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Confused condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Indecisive",
+							"entries": [
+								"You have the {@condition Rattled|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Random Actions",
+							"entries": [
+								"On your turn, roll on the Confused Behavior table to determine what you do.",
+								{
+									"type": "table",
+									"caption": "Confused Behavior",
+									"colLabels": [
+										"{@dice d8}",
+										"Effect"
+									],
+									"colStyles": [
+										"col-2 text-center",
+										"col-10"
+									],
+									"rows": [
+										[
+											"1",
+											"The Confused creature takes the {@action Dodge|XPHB} action and ends its turn."
+										],
+										[
+											"2\u20133",
+											"The Confused creature takes no action or {@variantrule Bonus Action|XPHB} and uses all of its movement to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
+										],
+										[
+											"4\u20135",
+											"The Confused creature can take either an action or a Bonus Action, and then moves half its {@variantrule Speed|XPHB} in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
+										],
+										[
+											"6\u20137",
+											"The Confused creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn."
+										],
+										[
+											"8",
+											"The Confused creature can act normally."
+										]
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Corroded",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Corroded condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Lingering Damage",
+							"entries": [
+								"You take Acid damage equal to the amount in parentheses at the start of each of your turns, such as 1d4 for Corroded (1d4). If you gain this condition again with a different amount, the higher amount takes precedence."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Lowered Defenses",
+							"entries": [
+								"You take a -2 penalty to your {@variantrule Armor Class|XPHB}, unless you're unarmored (your AC comes from Unarmored Defense, a spell such as {@spell mage armor|XPHB}, or 10 + your Dexterity modifier)."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"A creature can take an action or {@variantrule Bonus Action|XPHB} to clear the condition from you, or you can take an action to clear it yourself. You lose the Corroded condition when you gain the {@condition Wet|OTMDnD5e} condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Dazed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Dazed condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Limited Actions",
+							"entries": [
+								"On your turn, you can only take an action, or take a {@variantrule Bonus Action|XPHB}. If you become Dazed during your turn, your turn ends. You can make only one attack when you take the {@action Attack|XPHB} action, regardless of how many additional attacks you can normally make."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "No Concentration",
+							"entries": [
+								"Your {@status Concentration|OTMDnD5e} is broken."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Rattled",
+							"entries": [
+								"You have the {@condition Rattled|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on Reflex and Will saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Speechless",
+							"entries": [
+								"You can speak only falteringly."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Surprised",
+							"entries": [
+								"If you're Dazed when you roll {@variantrule Initiative|XPHB}, you have the {@condition Surprised|OTMDnD5e} condition."
+							]
+						}
+					]
+				},
+				"When a Dazed creature is affected by a spell or effect that grants it an extra action on its turn (such as the {@spell haste|XPHB} spell or the fighter's {@classFeature Action Surge|Fighter|XPHB|2|XPHB} feature), it can still take that extra action, in addition to the movement, action, or Bonus Action allowed by the Dazed condition.",
+				"The {@i cure ailment} power, {@spell lesser restoration|XPHB} spell, and {@spell greater restoration|XPHB} spell remove the Dazed condition. At the GM's discretion, other powers, spells, or effects might also remove it.",
+				"Some creatures have {@variantrule Immunity|XPHB} to the Dazed condition. At the GM's discretion, a creature that has Immunity to the {@condition Paralyzed|OTMDnD5e} or Stunned condition also has Immunity to the Dazed condition."
+			]
+		},
+		{
+			"name": "Deafened",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Deafened condition, you experience the following effect.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Can't Hear",
+							"entries": [
+								"You can't hear and automatically fail any ability check that requires hearing."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Disrupted",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Disrupted condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Backlash",
+							"entries": [
+								"When you attempt to cast a spell of 1st level or higher, you take Psychic damage equal to twice the spell's level. If you're concentrating on a spell at the start of your turn, you take Psychic damage equal to twice that spell's level, and you must succeed on a Fortitude saving throw (DC 10 + twice that spell's level) to maintain {@status Concentration|OTMDnD5e}. Damage from this effect doesn't otherwise force a saving throw to maintain Concentration."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Chance to Fail",
+							"entries": [
+								"Whenever you attempt to cast a spell, you must succeed on a Fortitude saving throw (DC 10 + the spell's level). On a failure, the spell fails and has no effect, but the spell slot isn't expended. On a Critical Failure, the slot is expended."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Rattled Immunity",
+							"entries": [
+								"If you're immune to the {@condition Rattled|OTMDnD5e} condition, you're immune to the Disrupted condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Downed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"When you drop to 0 {@variantrule Hit Points|XPHB} in combat, you gain the Downed condition and 1 stack of the {@condition Wounded|OTMDnD5e} condition, or 2 stacks if the attack that dropped you was a {@variantrule Critical Hit|XPHB}. While you have the Downed condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Inert",
+							"entries": [
+								"You have the {@condition Incapacitated|OTMDnD5e}, {@condition Immobilized|OTMDnD5e}, and {@condition Prone|OTMDnD5e} conditions, and you drop whatever you're holding. You can still speak as described in {@i Barely Conscious} and take {@variantrule Desperate Actions|OTMDnD5e}. Any lingering damage from your other conditions stops."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Defenseless",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition. You also have the {@condition Helpless|OTMDnD5e} condition against attackers within 5 feet of you."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Taking Damage",
+							"entries": [
+								"If you take damage, you suffer 1 failed {@variantrule Death Saving Throw|XPHB|death saving throw}, or 2 failed death saving throws if the damage is from a Critical Hit."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Barely Conscious",
+							"entries": [
+								"You can speak only falteringly, in no more than a few words audible within 10 feet."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Checks and Saves Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on ability checks, and you automatically fail Reflex saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Desperate Actions",
+							"entries": [
+								"On your turn, before you roll your death saving throw, you can choose to take one {@variantrule Desperate Actions|OTMDnD5e|Desperate Action}. You can take up to 3 Desperate Actions each time you gain the Downed condition. After that, you can take a Desperate Action on your turn only by accepting 1 failed death saving throw."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Exposed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Exposed condition, you experience the following effect.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"Attack rolls against you have {@variantrule Advantage|XPHB}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Frenzied",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Frenzied condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Dangerous",
+							"entries": [
+								"You have the {@condition Reckless|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Chaotic",
+							"entries": [
+								"Roll a d8. On a roll of 1\u20137, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Condition Immunities",
+							"entries": [
+								"If you are {@variantrule Immunity|XPHB|Immune} to the {@condition Charmed|OTMDnD5e} or {@condition Goaded|OTMDnD5e} conditions, you are Immune to the Frenzied condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Frightened",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Frightened condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Ability Checks and Attacks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on ability checks and attack rolls while the source of fear is within line of sight."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Can't Approach",
+							"entries": [
+								"You can't willingly move closer to the source of fear."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Frostbite",
+			"source": "OTMDnD5e",
+			"entries": [
+				"Frostbite stacks up to a maximum of 10, and most sources inflict 2 stacks. While you have the Frostbite condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speed Reduced",
+							"entries": [
+								"Your {@variantrule Speed|XPHB} is reduced by 5 feet for each stack of Frostbite you have. If this reduction exceeds your Speed, your Speed becomes 0."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Numbing Cold",
+							"entries": [
+								"While you have 5 or more stacks of Frostbite, you can't take {@variantrule Bonus Action|XPHB|Bonus Actions}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Frostbite Damage",
+							"entries": [
+								"The first time on each of your turns that you make a weapon attack or attempt to cast a spell with a Somatic component, you take Cold damage equal to twice your number of Frostbite stacks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"You lose 1 stack of Frostbite at the end of each of your turns, and you lose 2 stacks each time you take Fire damage. Alternatively, you can lose 2 stacks on your turn if you move more than half your Speed, light a torch, or sit near a campfire or other lit source. You lose all stacks of Frostbite when you gain the {@condition Burning|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Condition Resistance",
+							"entries": [
+								"If you're immune to Cold damage, you're immune to the Frostbite condition. If you're resistant to Cold damage, you have {@variantrule Advantage|XPHB} on saving throws to resist the Frostbite condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Frozen",
+			"source": "OTMDnD5e",
+			"entries": [
+				"When you reach 10 stacks of {@condition Frostbite|OTMDnD5e}, you lose all stacks of Frostbite and gain the Frozen condition. While you have the Frozen condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Stuck",
+							"entries": [
+								"You have the {@condition Restrained|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Helpless",
+							"entries": [
+								"You have the {@condition Helpless|OTMDnD5e} condition against attacks that deal Bludgeoning, Thunder, or Fire damage."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Breaking Free",
+							"entries": [
+								"You or another creature can take the {@action Utilize|XPHB} action to break the ice away. To do so, the creature taking the action must succeed on a Strength ({@skill Athletics|XPHB}) check. On a successful check, the condition ends. The DC is indicated by the condition, such as Frozen (DC 15). The condition also ends if you or an ally deals 15 Bludgeoning or Fire damage to the ice."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Condition Resistance",
+							"entries": [
+								"If you're immune to Cold damage, you're immune to the Frozen condition. If you're resistant to Cold damage, you have {@variantrule Advantage|XPHB} on saving throws to resist the Frozen condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Goaded",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Goaded condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Fixated",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on attack rolls against any creature other than the one that Goaded you. You also have Disadvantage on {@skill Investigation|XPHB} and {@skill Perception|XPHB} checks to perceive or examine creatures or objects other than the source of your fixation."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Enraged",
+							"entries": [
+								"If you can see or hear the enemy that Goaded you within 60 feet, you must end your turn closer to that enemy than you started unless you are already within 5 feet."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Condition Immunities",
+							"entries": [
+								"You're immune to the {@condition Charmed|OTMDnD5e}, {@condition Frightened|OTMDnD5e}, and {@condition Frenzied|OTMDnD5e} conditions."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Grappled",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Grappled condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"You have the {@condition Immobilized|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on attack rolls against any target other than the grappler."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Movable",
+							"entries": [
+								"The grappler can drag or carry you when it moves, but it's counted as {@variantrule Difficult Terrain|XPHB} unless you are Tiny or two or more sizes smaller than it."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending a Grapple",
+							"entries": [
+								"A Grappled creature can use its action to make a Strength ({@skill Athletics|XPHB}) or Dexterity ({@skill Acrobatics|XPHB}) check against the grapple's escape DC, ending the condition on itself on a success. The condition also ends if the grappler has the {@condition Incapacitated|OTMDnD5e} condition or if the distance between the Grappled target and the grappler exceeds the grapple's range. In addition, the grappler can release the target at any time (no action required)."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Hastened",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Hastened condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Swift",
+							"entries": [
+								"Your {@variantrule Speed|XPHB} is doubled."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Evasive",
+							"entries": [
+								"You have a +2 bonus to your {@variantrule Armor Class|XPHB}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Helpless",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Helpless condition, you experience the following effect.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Automatic Critical Hits",
+							"entries": [
+								"Any attack that hits you is a {@variantrule Critical Hit|XPHB}. This may be related to specific effects, which are detailed in the triggering ability or condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Hidden",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Hidden condition, you experience the following effects. Except for Surprise, each effect applies only to creatures you're Hidden from.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Concealed",
+							"entries": [
+								"You aren't affected by any effect that requires its target to be seen. Creatures you're Hidden from don't know which space you're in. Your location can still be detected by any noise your equipment makes."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"Attack rolls against you have {@variantrule Disadvantage|XPHB}, and your attack rolls have {@variantrule Advantage|XPHB}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Surprise",
+							"entries": [
+								"If you're Hidden from every enemy when you roll {@variantrule Initiative|XPHB}, you have Advantage on the roll."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"You stop being Hidden from a creature when any of the following happens:",
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "Found",
+											"entries": [
+												"The creature succeeds on a Wisdom ({@skill Perception|XPHB}) check against your {@skill Stealth|XPHB} total, usually by taking the {@action Search|XPHB} action."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Revealed",
+											"entries": [
+												"You make an attack roll, cast a spell with a Verbal component, or make a sound louder than a whisper. You stop being Hidden from every creature immediately after the roll, spell, or sound."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Seen",
+											"entries": [
+												"The creature can see you. Being {@variantrule Heavily Obscured|XPHB}, behind {@variantrule Cover|XPHB|Three-Quarters Cover} or {@variantrule Cover|XPHB|Total Cover}, or {@condition Invisible|OTMDnD5e} keeps you out of its sight. On your own turn, this applies only if the creature can see you when your turn ends. {@status Alert|OTMDnD5e} and {@status Distracted|OTMDnD5e} creatures change when this applies."
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Immobilized",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Immobilized condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"Your {@variantrule Speed|XPHB} is 0, and you can't benefit from any bonus to your Speed. If you're {@variantrule Flying|XPHB|flying} when you become Immobilized, you fall, unless you can {@variantrule Hover|XPHB|hover}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Incapacitated",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Incapacitated condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Inactive",
+							"entries": [
+								"You can't take any {@variantrule Action|XPHB|action}, {@variantrule Bonus Action|XPHB}, or {@variantrule Reaction|XPHB}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "No Concentration",
+							"entries": [
+								"Your {@status Concentration|OTMDnD5e} is broken."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Speechless",
+							"entries": [
+								"You can't speak."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Surprised",
+							"entries": [
+								"If you're Incapacitated when you roll {@variantrule Initiative|XPHB}, you have the {@condition Surprised|OTMDnD5e} condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Invisible",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Invisible condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Can't Be Seen",
+							"entries": [
+								"Creatures can't see you unless they have a way to see invisible things, such as {@sense Blindsight|XPHB}, {@sense Truesight|XPHB}, or {@spell see invisibility|XPHB}. Anything you're wearing or carrying is invisible too."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Concealed",
+							"entries": [
+								"You aren't affected by any effect that requires its target to be seen unless the effect's creator can see you."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"Attack rolls against you have {@variantrule Disadvantage|XPHB}, and your attack rolls have {@variantrule Advantage|XPHB}. If a creature can see you, you don't gain this benefit against that creature."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Hiding",
+							"entries": [
+								"Being Invisible doesn't make you {@condition Hidden|OTMDnD5e}. Unless you take the {@action Hide|XPHB} action, creatures know which space you're in from the noise you make and the tracks you leave. Because creatures can't see you, you can take the Hide action anywhere, even in the open."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Maimed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Maimed condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Injured",
+							"entries": [
+								"You have the {@condition Bleeding|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Inhibited",
+							"entries": [
+								"You have the {@condition Slowed|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"This condition ends when the Bleeding condition it gives you ends."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Paralyzed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Paralyzed condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Incapacitated",
+							"entries": [
+								"You have the {@condition Incapacitated|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"You have the {@condition Immobilized|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Automatic Critical Hits",
+							"entries": [
+								"You have the {@condition Helpless|OTMDnD5e} condition against attackers within 5 feet of you."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws Affected",
+							"entries": [
+								"You automatically fail Reflex saving throws."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Petrified",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Petrified condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Turned to Inanimate Substance",
+							"entries": [
+								"You are transformed, along with any nonmagical objects you are wearing and carrying, into a solid inanimate substance (usually stone). Your weight increases by a factor of ten, and you cease aging. While in this state, you are unaware of your surroundings."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Incapacitated",
+							"entries": [
+								"You have the {@condition Incapacitated|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"You have the {@condition Immobilized|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws Affected",
+							"entries": [
+								"You automatically fail Reflex {@variantrule Saving Throw|XPHB|saving throws}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Resist Damage",
+							"entries": [
+								"You have {@variantrule Resistance|XPHB} to all damage."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Poison Immunity",
+							"entries": [
+								"You have {@variantrule Immunity|XPHB} to the {@condition Poisoned|OTMDnD5e} condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Poisoned",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Poisoned condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Ability Checks and Attacks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on attack rolls and ability checks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Lingering Damage",
+							"entries": [
+								"If the condition shows an amount in parentheses, such as Poisoned (1d4), you take that much Poison damage at the start of each of your turns. If you gain this condition again with a different amount, the higher amount takes precedence."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Prone",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Prone condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Restricted Movement",
+							"entries": [
+								"Your only movement options are to crawl or to spend an amount of movement equal to half your {@variantrule Speed|XPHB} (round down) to right yourself and thereby end the condition. If your {@variantrule Speed|XPHB} is 0, you can't right yourself."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on attack rolls. An attack roll against you has {@variantrule Advantage|XPHB} if the attacker is within 5 feet of you. Otherwise, that attack roll has Disadvantage."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Rattled",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Rattled condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "No Boon Dice",
+							"entries": [
+								"You can't benefit from {@variantrule Bonus Die|OTMDnD5e|Boon Dice}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "No Reactions",
+							"entries": [
+								"You can't take {@variantrule Reaction|XPHB|Reactions}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Dazed Immunity",
+							"entries": [
+								"If you're immune to the {@condition Dazed|OTMDnD5e} condition, you're immune to the Rattled condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Reckless",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Reckless condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Dangerous",
+							"entries": [
+								"You have {@variantrule Advantage|XPHB} on attack rolls."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Foolhardy",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Restrained",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Restrained condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"You have the {@condition Immobilized|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition, and your attack rolls have {@variantrule Disadvantage|XPHB}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws and Checks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on Dexterity-based ability checks and Reflex saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Spellcasting Affected",
+							"entries": [
+								"You can't cast spells that have a Somatic component."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Shocked",
+			"source": "OTMDnD5e",
+			"entries": [
+				"When you gain the Shocked condition, you immediately drop one item you're holding in your hands. While you have the Shocked condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Rattled",
+							"entries": [
+								"You have the {@condition Rattled|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws and Checks Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on Dexterity-based ability checks and Reflex saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Fumbling",
+							"entries": [
+								"You must spend an action to draw, stow, or pick up an object."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Silenced",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Silenced condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speechless",
+							"entries": [
+								"You can't speak."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Spellcasting Affected",
+							"entries": [
+								"You can't cast spells that require a Verbal component."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Slowed",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Slowed condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Speed Halved",
+							"entries": [
+								"Your {@variantrule Speed|XPHB} is halved."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Lowered Defenses",
+							"entries": [
+								"You take a -2 penalty to your {@variantrule Armor Class|XPHB}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Stupefied",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Stupefied condition, your thoughts and instincts are clouded, and you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Mind Clouded",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on Intelligence, Wisdom, and Charisma checks, Will saving throws, and spell attack rolls. Your spell save DC, and any other DC you set using one of those abilities, is reduced by 2."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Limited Casting",
+							"entries": [
+								"You can take the {@action Magic|XPHB} action only to cast a cantrip with a casting time of 1 action."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Concentration Affected",
+							"entries": [
+								"You have Disadvantage on Fortitude saving throws to maintain {@status Concentration|OTMDnD5e} on spells."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Surprised",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Surprised condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Caught Off Guard",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on {@variantrule Initiative|XPHB} rolls."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Rattled",
+							"entries": [
+								"You have the {@condition Rattled|OTMDnD5e} condition until the end of the first round of combat."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Unconscious",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Unconscious condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Inert",
+							"entries": [
+								"You have the {@condition Incapacitated|OTMDnD5e} and {@condition Prone|OTMDnD5e} conditions, and you drop whatever you're holding. When this condition ends, you remain {@condition Prone|OTMDnD5e}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Speed 0",
+							"entries": [
+								"You have the {@condition Immobilized|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Attacks Affected",
+							"entries": [
+								"You have the {@condition Exposed|OTMDnD5e} condition."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Automatic Critical Hits",
+							"entries": [
+								"You have the {@condition Helpless|OTMDnD5e} condition against attackers within 5 feet of you."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws Affected",
+							"entries": [
+								"You automatically fail Reflex {@variantrule Saving Throw|XPHB|saving throws}."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Unaware",
+							"entries": [
+								"You're unaware of your surroundings."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Weakened",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Weakened condition, you experience the following effect.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Feeble",
+							"entries": [
+								"You deal half damage with weapon attacks and spell attacks."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Wet",
+			"source": "OTMDnD5e",
+			"entries": [
+				"When you gain the Wet condition, you lose the {@condition Burning|OTMDnD5e} and {@condition Corroded|OTMDnD5e} conditions, if you have them. The Wet condition lasts for 10 rounds or until you move your full {@variantrule Speed|XPHB} in a single turn; gaining the condition again refreshes its duration to 10 rounds. While you have the Wet condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Fireproof",
+							"entries": [
+								"Your susceptibility to Fire damage decreases by one tier ({@variantrule Vulnerability|XPHB|Vulnerable} → {@variantrule Weakness|OTMDnD5e|Weak} → Neutral → {@variantrule Resistance|XPHB|Resistant} → {@variantrule Immunity|XPHB|Immune}). After you take Fire damage or gain the Burning condition, this condition ends."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Resistance Affected",
+							"entries": [
+								"Your susceptibility to Lightning and Cold damage increases by one tier (Immune → Resistant → Neutral → Weak → Vulnerable)."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Conductor",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on saving throws to resist Lightning or its effects."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Hypothermia",
+							"entries": [
+								"When you would gain stacks of the {@condition Frostbite|OTMDnD5e} condition, you instead gain double that number of stacks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"The condition ends when you dry off, such as through a spell like {@spell prestidigitation|XPHB} or as part of a {@variantrule Short Rest|XPHB} or {@variantrule Long Rest|XPHB}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Withered",
+			"source": "OTMDnD5e",
+			"entries": [
+				"While you have the Withered condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Halved Healing",
+							"entries": [
+								"Healing you receive is halved. If another condition or effect reduces the amount of healing you receive, the larger reduction takes precedence."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Reduced Vitality",
+							"entries": [
+								"Your {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced by an amount equal to the Necrotic damage that inflicted this condition on you. The reduction lasts until you finish a {@variantrule Short Rest|XPHB} or {@variantrule Long Rest|XPHB}, even if this condition ends first. If you gain this condition again before then, your Hit Point maximum is reduced by whichever amount is larger, not both. If this reduction lowers your Hit Point maximum to 0, you die."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Saving Throws Affected",
+							"entries": [
+								"You have {@variantrule Disadvantage|XPHB} on Fortitude and Will saving throws."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Wounded",
+			"source": "OTMDnD5e",
+			"entries": [
+				"You gain stacks of the Wounded condition when you drop to 0 {@variantrule Hit Points|XPHB} in combat: 1 stack, or 2 stacks if the attack that dropped you was a {@variantrule Critical Hit|XPHB} (see the {@condition Downed|OTMDnD5e} condition). Your {@variantrule Death Saving Throw|XPHB|death saving throws}, and Critical Hits you take while you {@variantrule Desperate Actions|OTMDnD5e|Brace}, can also add or remove stacks. Wounded stacks up to a maximum of 6.",
+				{
+					"type": "table",
+					"caption": "Death Saves and Wounded",
+					"colLabels": [
+						"Death Save",
+						"Result",
+						"Effect on Wounded"
+					],
+					"colStyles": [
+						"col-4",
+						"col-3",
+						"col-5"
+					],
+					"rows": [
+						[
+							"20 (Critical Success)",
+							"1 success.",
+							"Lose 1 stack."
+						],
+						[
+							"10\u201319 (Success)",
+							"1 success.",
+							"No change."
+						],
+						[
+							"2\u20139 (Failure)",
+							"1 failure.",
+							"No change."
+						],
+						[
+							"1 (Critical Failure)",
+							"1 failure.",
+							"Gain 1 stack."
+						]
+					]
+				},
+				"While you have the Wounded condition, you experience the following effects.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Lingering Wounds",
+							"entries": [
+								"Your stacks of Wounded remain when you regain Hit Points or are stabilized. Each time you drop to 0 Hit Points again in combat, you gain more stacks, as described above."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Borrowed Time",
+							"entries": [
+								"If you drop to 0 Hit Points while you already have 3 or more stacks of Wounded, you start with 1 failed death saving throw."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Harder to Stabilize",
+							"entries": [
+								"When a creature takes the {@action Help|XPHB} action to stabilize you, the DC of its Wisdom ({@skill Medicine|XPHB}) check equals 10 + your number of Wounded stacks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "After the Fight",
+							"entries": [
+								"When combat ends, every 2 stacks of Wounded you have become 1 level of Fatigue. A leftover stack remains."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Condition",
+							"entries": [
+								"You can end this condition by healing to your Hit Point maximum and finishing a {@variantrule Short Rest|XPHB}, or by finishing a {@variantrule Long Rest|XPHB}. Certain spells also remove stacks: {@spell spare the dying|XPHB} removes 1 stack when it stabilizes a creature, {@spell lesser restoration|XPHB} removes 2 stacks, and {@spell greater restoration|XPHB} removes all stacks."
+							]
+						}
+					]
 				}
 			]
 		}
 	],
-	"itemProperty": [
+	"status": [
 		{
-			"name": "Reach",
-			"abbreviation": "R",
+			"name": "Alert",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
 			"entries": [
+				"The GM decides which creatures are Alert, such as sentries on duty or guards after an alarm. In combat, you also become Alert until the start of your next turn when you take the {@action Search|XPHB} action or {@action Ready|XPHB} an action that triggers on seeing a creature. Anyone who can see you can tell that you're Alert. While you're Alert, you experience the following effect.",
 				{
 					"type": "entries",
-					"name": "Reach",
 					"entries": [
-						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
+						{
+							"type": "entries",
+							"name": "Watchful",
+							"entries": [
+								"While you're Alert, you're actively looking for someone or something. A creature that's {@condition Hidden|OTMDnD5e} from you stops being Hidden the moment you can see it, even during its own turn."
+							]
+						}
 					]
 				}
 			]
 		},
 		{
-			"name": "Thrown",
-			"abbreviation": "T",
+			"name": "Bloodied",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
 			"entries": [
+				"A creature is Bloodied while it has half its {@variantrule Hit Points|XPHB} or fewer remaining."
+			]
+		},
+		{
+			"name": "Concentration",
+			"source": "OTMDnD5e",
+			"entries": [
+				"Some spells and other effects require Concentration to remain active, as specified in their descriptions. If the effect's creator loses Concentration, the effect ends. If the effect has a maximum duration, the effect's description specifies how long the creator can concentrate on it: up to 1 minute, 1 hour, or some other duration. The creator can end Concentration at any time (no action required). The following factors break Concentration.",
 				{
 					"type": "entries",
-					"name": "Thrown",
 					"entries": [
-						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
-						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+						{
+							"type": "entries",
+							"name": "Another Concentration Effect",
+							"entries": [
+								"You lose Concentration on an effect the moment you start casting a spell that requires Concentration or activate another effect that requires Concentration."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Damage",
+							"entries": [
+								"If you take damage, you must succeed on a Fortitude saving throw to maintain Concentration. The DC equals 10 or half the damage taken (round down), whichever number is higher, up to a maximum DC of 30."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Incapacitated or Dead",
+							"entries": [
+								"Your Concentration ends if you have the {@condition Incapacitated|OTMDnD5e} condition or you die."
+							]
+						}
 					]
 				}
 			]
 		},
 		{
-			"name": "Ammunition",
-			"abbreviation": "AMMO",
+			"name": "Distracted",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
 			"entries": [
+				"The GM decides which creatures are Distracted, such as guards absorbed in a dice game or a clerk buried in paperwork. Anyone who can see you can tell that you're Distracted. While you're Distracted, you experience the following effects.",
 				{
 					"type": "entries",
-					"name": "Ammunition",
 					"entries": [
-						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
-						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+						{
+							"type": "entries",
+							"name": "Oblivious",
+							"entries": [
+								"You don't count as seeing other creatures for the {@action Hide|XPHB} action or for the {@condition Hidden|OTMDnD5e} condition's {@b Seen} trigger. A creature that's Hidden from you stays Hidden unless you find it or it reveals itself."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Ending the Status",
+							"entries": [
+								"You stop being Distracted when you take damage, after you roll {@variantrule Initiative|XPHB}, take the {@action Search|XPHB} action, become {@status Alert|OTMDnD5e}, or when whatever holds your attention ends."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Caught Off Guard",
+							"entries": [
+								"If you're Distracted when Initiative is rolled, you have the {@condition Surprised|OTMDnD5e} condition."
+							]
+						}
 					]
 				}
-			]
-		},
-		{
-			"name": "Aerodynamic",
-			"abbreviation": "AER",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.dmg2}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Aerodynamic",
-					"entries": [
-						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
-					]
-				}
-			]
-		},
-		{
-			"name": "Agile",
-			"abbreviation": "AGI",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Agile",
-					"entries": [
-						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB} later on the same turn, provided you aren't holding another weapon in your other hand. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
-					]
-				}
-			]
-		},
-		{
-			"name": "Armor-Piercing",
-			"abbreviation": "AP",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Armor-Piercing",
-					"entries": [
-						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
-						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
-					]
-				}
-			]
-		},
-		{
-			"name": "Attached",
-			"abbreviation": "ATT",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Attached",
-					"entries": [
-						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
-					]
-				}
-			]
-		},
-		{
-			"name": "Brutal",
-			"abbreviation": "BRU",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Brutal",
-					"entries": [
-						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		},
-		{
-			"name": "Concussive",
-			"abbreviation": "CONC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Concussive",
-					"entries": [
-						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
-					]
-				}
-			]
-		},
-		{
-			"name": "CQC",
-			"abbreviation": "CQC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "CQC",
-					"entries": [
-						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cumbersome",
-			"abbreviation": "CUM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Cumbersome",
-					"entries": [
-						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
-					]
-				}
-			]
-		},
-		{
-			"name": "Demolitionist",
-			"abbreviation": "DEM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Demolitionist",
-					"entries": [
-						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
-					]
-				}
-			]
-		},
-		{
-			"name": "Firearm",
-			"abbreviation": "FIR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Firearm",
-					"entries": [
-						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
-						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
-					]
-				}
-			]
-		},
-		{
-			"name": "Indirect",
-			"abbreviation": "IND",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Indirect",
-					"entries": [
-						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
-					]
-				}
-			]
-		},
-		{
-			"name": "Misfire",
-			"abbreviation": "MSF",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Misfire",
-					"entries": [
-						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Parry",
-			"abbreviation": "PAR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Parry",
-					"entries": [
-						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Precise",
-			"abbreviation": "PRE",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Precise",
-					"entries": [
-						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
-					]
-				}
-			]
-		},
-		{
-			"name": "Recoil",
-			"abbreviation": "RCL",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Recoil",
-					"entries": [
-						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Reload",
-			"abbreviation": "RLD",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.reload}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Reload",
-					"entries": [
-						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
-					]
-				}
-			]
-		},
-		{
-			"name": "Returning",
-			"abbreviation": "RET",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Returning",
-					"entries": [
-						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scatter",
-			"abbreviation": "SCT",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scatter",
-					"entries": [
-						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
-						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scourge",
-			"abbreviation": "SCG",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scourge",
-					"entries": [
-						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
-					]
-				}
-			]
-		},
-		{
-			"name": "Special",
-			"abbreviation": "SP",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special",
-					"entries": [
-						"This weapon has a custom property that is detailed in this description."
-					]
-				}
-			]
-		},
-		{
-			"name": "Subtle",
-			"abbreviation": "SUB",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Subtle",
-					"entries": [
-						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Unsportsmanlike",
-			"abbreviation": "UNS",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Unsportsmanlike",
-					"entries": [
-						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		}
-	],
-	"skill": [
-		{
-			"name": "Culture",
-			"source": "OTMDnD5e",
-			"ability": "int",
-			"entries": [
-				"Recall the customs, laws, and etiquette of another culture, or convey simple ideas without a shared language."
-			]
-		},
-		{
-			"name": "Engineering",
-			"source": "OTMDnD5e",
-			"ability": "int",
-			"entries": [
-				"Recall how a structure or device works, or advance a project involving building, invention, or mathematics."
-			]
-		},
-		{
-			"name": "Streetwise",
-			"source": "OTMDnD5e",
-			"ability": "cha",
-			"entries": [
-				"Find your way through the people and places of a city, such as locating a black market or getting word on a local rumor."
 			]
 		}
 	],
 	"variantrule": [
+		{
+			"name": "Desperate Actions",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"When you take a Desperate Action, choose one of the following options.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Crawl",
+							"entries": [
+								"You crawl up to 5 feet. This movement doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks}, and you can't use it to right yourself. You can't crawl into or through {@variantrule Difficult Terrain|XPHB} unless you're already in it."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Brace",
+							"entries": [
+								"You put up the best defense you can muster. Until the start of your next turn, each {@variantrule Critical Hit|XPHB} you take causes 1 failed {@variantrule Death Saving Throw|XPHB|death saving throw} and gives you 1 stack of the {@condition Wounded|OTMDnD5e} condition, instead of 2 failed death saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Shout",
+							"entries": [
+								"You cry out for aid. One ally within 30 feet of you can immediately move up to half its {@variantrule Speed|XPHB} directly toward you. This movement doesn't provoke Opportunity Attacks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Inspire",
+							"entries": [
+								"You instill courage in an ally. Choose an ally you can see within 30 feet of you. That ally gains 1 {@variantrule Inspiration|OTMDnD5e|Inspiration Die}."
+							]
+						}
+					]
+				}
+			]
+		},
 		{
 			"name": "Skill: Acrobatics",
 			"source": "OTMDnD5e",
@@ -4000,6 +5646,476 @@
 						"Repairing a broken Shield also takes 1 hour, but it requires a successful DC 15 check with those tools. On a failure, the Shield can't be repaired in the field and must be taken to a smith."
 					]
 				}
+			]
+		},
+		{
+			"name": "Bonus Die",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"A Bonus Die is an extra die that you roll along with the d20 when you make a {@variantrule D20 Test|XPHB}. Features, spells, and conditions can give you a Bonus Die on specific rolls, such as attack rolls, saving throws, or ability checks with a particular skill or tool. A Bonus Die is a d4 unless the effect that grants it says otherwise, and it comes in two kinds.",
+				{
+					"type": "entries",
+					"name": "Boon Die",
+					"entries": [
+						"You add the number rolled on a Boon Die to the roll's total."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Bane Die",
+					"entries": [
+						"You subtract the number rolled on a Bane Die from the roll's total."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Multiple Bonus Dice",
+					"entries": [
+						"A roll can't have more than one Boon Die or more than one Bane Die. If a roll that already has a Boon Die would gain another, you don't roll a second die. Instead, the roll's Boon Die increases by one size, from d4 to d6 or from d6 to d8. A Bane Die increases in the same way. When effects grant dice of different sizes, start with the largest die and increase it once for each other effect. A Bonus Die can't be larger than a d12. Once it reaches that size, further dice of the same kind have no effect. Multiple instances of the same effect, such as being {@condition Blessed|OTMDnD5e} by two different creatures, count as one effect and grant only one die."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Boon and Bane Together",
+					"entries": [
+						"A roll can have both a Boon Die and a Bane Die. If it does, roll both. They don't cancel each other."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Advantage and Disadvantage",
+					"entries": [
+						"If a roll has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB} as well as a Bonus Die, roll the d20 twice as normal, but roll each Bonus Die only once."
+					]
+				},
+				"{@i See also} {@variantrule Advantage|XPHB}, {@variantrule Disadvantage|XPHB}, and {@variantrule D20 Test|XPHB}."
+			]
+		},
+		{
+			"name": "Boon Die",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"A Boon Die is a {@variantrule Bonus Die|OTMDnD5e} that you add to a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Boon Dice on the same roll increase its size (d4 to d6 to d8) instead of adding more dice.",
+				"{@i See also} {@variantrule Bonus Die|OTMDnD5e}."
+			]
+		},
+		{
+			"name": "Bane Die",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"A Bane Die is a {@variantrule Bonus Die|OTMDnD5e} that you subtract from a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Bane Dice on the same roll increase its size (d4 to d6 to d8) instead of adding more dice.",
+				"{@i See also} {@variantrule Bonus Die|OTMDnD5e}."
+			]
+		}
+	],
+	"itemProperty": [
+		{
+			"name": "Reach",
+			"abbreviation": "R",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Reach",
+					"entries": [
+						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
+					]
+				}
+			]
+		},
+		{
+			"name": "Thrown",
+			"abbreviation": "T",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Thrown",
+					"entries": [
+						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
+						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ammunition",
+			"abbreviation": "AMMO",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Ammunition",
+					"entries": [
+						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
+						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aerodynamic",
+			"abbreviation": "AER",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.dmg2}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Aerodynamic",
+					"entries": [
+						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Agile",
+			"abbreviation": "AGI",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Agile",
+					"entries": [
+						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB} later on the same turn, provided you aren't holding another weapon in your other hand. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
+					]
+				}
+			]
+		},
+		{
+			"name": "Armor-Piercing",
+			"abbreviation": "AP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Armor-Piercing",
+					"entries": [
+						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
+						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
+					]
+				}
+			]
+		},
+		{
+			"name": "Attached",
+			"abbreviation": "ATT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Attached",
+					"entries": [
+						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brutal",
+			"abbreviation": "BRU",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Brutal",
+					"entries": [
+						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Concussive",
+			"abbreviation": "CONC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Concussive",
+					"entries": [
+						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
+					]
+				}
+			]
+		},
+		{
+			"name": "CQC",
+			"abbreviation": "CQC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "CQC",
+					"entries": [
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Cumbersome",
+			"abbreviation": "CUM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Cumbersome",
+					"entries": [
+						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
+					]
+				}
+			]
+		},
+		{
+			"name": "Demolitionist",
+			"abbreviation": "DEM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Demolitionist",
+					"entries": [
+						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
+					]
+				}
+			]
+		},
+		{
+			"name": "Firearm",
+			"abbreviation": "FIR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Firearm",
+					"entries": [
+						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
+						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
+					]
+				}
+			]
+		},
+		{
+			"name": "Indirect",
+			"abbreviation": "IND",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Indirect",
+					"entries": [
+						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
+					]
+				}
+			]
+		},
+		{
+			"name": "Misfire",
+			"abbreviation": "MSF",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Misfire",
+					"entries": [
+						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Parry",
+			"abbreviation": "PAR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Parry",
+					"entries": [
+						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Precise",
+			"abbreviation": "PRE",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Precise",
+					"entries": [
+						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
+					]
+				}
+			]
+		},
+		{
+			"name": "Recoil",
+			"abbreviation": "RCL",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Recoil",
+					"entries": [
+						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Reload",
+			"abbreviation": "RLD",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.reload}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Reload",
+					"entries": [
+						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
+					]
+				}
+			]
+		},
+		{
+			"name": "Returning",
+			"abbreviation": "RET",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Returning",
+					"entries": [
+						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scatter",
+			"abbreviation": "SCT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scatter",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
+						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scourge",
+			"abbreviation": "SCG",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scourge",
+					"entries": [
+						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
+					]
+				}
+			]
+		},
+		{
+			"name": "Special",
+			"abbreviation": "SP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Special",
+					"entries": [
+						"This weapon has a custom property that is detailed in this description."
+					]
+				}
+			]
+		},
+		{
+			"name": "Subtle",
+			"abbreviation": "SUB",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Subtle",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Unsportsmanlike",
+			"abbreviation": "UNS",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Unsportsmanlike",
+					"entries": [
+						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		}
+	],
+	"skill": [
+		{
+			"name": "Culture",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall the customs, laws, and etiquette of another culture, or convey simple ideas without a shared language."
+			]
+		},
+		{
+			"name": "Engineering",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall how a structure or device works, or advance a project involving building, invention, or mathematics."
+			]
+		},
+		{
+			"name": "Streetwise",
+			"source": "OTMDnD5e",
+			"ability": "cha",
+			"entries": [
+				"Find your way through the people and places of a city, such as locating a black market or getting word on a local rumor."
 			]
 		}
 	]
