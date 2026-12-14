@@ -18,7 +18,7 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1796971088,
+		"dateLastModified": 1797221436,
 		"edition": "one",
 		"spellSchools": {
 			"BM": {
@@ -32,7 +32,7 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "79cc2031e4"
+		"_dateLastModifiedHash": "29db158f4a"
 	},
 	"baseitem": [
 		{
@@ -2944,7 +2944,7 @@
 							"type": "entries",
 							"name": "Ending the Condition",
 							"entries": [
-								"At the end of each of your turns, you can make a DC 15 Fortitude saving throw, ending the condition on yourself on a success. The condition also ends if you, or a creature within 5 feet of you, takes an action to succeed on a DC 15 Wisdom ({@skill Medicine|XPHB}) check, or if you drop to 0 Hit Points."
+								"At the end of each of your turns, you can make a DC 15 Fortitude saving throw, ending the condition on yourself on a success. The condition also ends if you, or a creature within 5 feet of you, takes an {@variantrule Action|XPHB|action} to succeed on a DC 15 Wisdom ({@skill Medicine|XPHB}) check, or if you drop to 0 Hit Points."
 							]
 						}
 					]
@@ -3029,7 +3029,7 @@
 							"type": "entries",
 							"name": "Ending the Condition",
 							"entries": [
-								"You can take an action to end the condition on yourself, or another creature within 5 feet of you can take an action or a {@variantrule Bonus Action|XPHB} to end it. You can also drop {@condition Prone|OTMDnD5e} and forgo all your movement to end the condition. The condition also ends if you gain the {@condition Wet|OTMDnD5e} condition or are submerged in water or a similar smothering fluid. A means of dousing flame at range, such as the {@spell control flames|XGE} spell, can also end it."
+								"You can take an {@variantrule Action|XPHB|action} to end the condition on yourself, or another creature within 5 feet of you can take an {@variantrule Action|XPHB|action} or a {@variantrule Bonus Action|XPHB} to end it. You can also drop {@condition Prone|OTMDnD5e} and forgo all your movement to end the condition. The condition also ends if you gain the {@condition Wet|OTMDnD5e} condition or are submerged in water or a similar smothering fluid. A means of dousing flame at range, such as the {@spell control flames|XGE} spell, can also end it."
 							]
 						},
 						{
@@ -3106,15 +3106,15 @@
 											"The Confused creature takes the {@action Dodge|XPHB} action and ends its turn."
 										],
 										[
-											"2\u20133",
-											"The Confused creature takes no action or {@variantrule Bonus Action|XPHB} and uses all of its movement to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
+											"2–3",
+											"The Confused creature takes no {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB} and uses all of its movement to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"4\u20135",
+											"4–5",
 											"The Confused creature can take either an action or a Bonus Action, and then moves half its {@variantrule Speed|XPHB} in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"6\u20137",
+											"6–7",
 											"The Confused creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn."
 										],
 										[
@@ -3155,7 +3155,7 @@
 							"type": "entries",
 							"name": "Ending the Condition",
 							"entries": [
-								"A creature can take an action or {@variantrule Bonus Action|XPHB} to clear the condition from you, or you can take an action to clear it yourself. You lose the Corroded condition when you gain the {@condition Wet|OTMDnD5e} condition."
+								"A creature can take an {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB} to clear the condition from you, or you can take an action to clear it yourself. You lose the Corroded condition when you gain the {@condition Wet|OTMDnD5e} condition."
 							]
 						}
 					]
@@ -3174,7 +3174,7 @@
 							"type": "entries",
 							"name": "Limited Actions",
 							"entries": [
-								"On your turn, you can only take an action, or take a {@variantrule Bonus Action|XPHB}. If you become Dazed during your turn, your turn ends. You can make only one attack when you take the {@action Attack|XPHB} action, regardless of how many additional attacks you can normally make."
+								"On your turn, you can only take an {@variantrule Action|XPHB|action}, or take a {@variantrule Bonus Action|XPHB}. If you become Dazed during your turn, your turn ends. You can make only one attack when you take the {@action Attack|XPHB} action, regardless of how many additional attacks you can normally make."
 							]
 						},
 						{
@@ -3363,7 +3363,7 @@
 							"type": "entries",
 							"name": "Chaotic",
 							"entries": [
-								"Roll a d8. On a roll of 1\u20137, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
+								"Roll a d8. On a roll of 1–7, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
 							]
 						},
 						{
@@ -4295,7 +4295,7 @@
 							"type": "entries",
 							"name": "Fireproof",
 							"entries": [
-								"Your susceptibility to Fire damage decreases by one tier ({@variantrule Vulnerability|XPHB|Vulnerable} → {@variantrule Weakness|OTMDnD5e|Weak} → Neutral → {@variantrule Resistance|XPHB|Resistant} → {@variantrule Immunity|XPHB|Immune}). After you take Fire damage or gain the Burning condition, this condition ends."
+								"Your susceptibility to Fire damage decreases by one tier ({@variantrule Vulnerability|XPHB|Vulnerable} → {@variantrule Weakness|OTMDnD5e|Weak} → Neutral → {@variantrule Resistance|XPHB|Resistant} → {@variantrule Immunity|XPHB|Immune}). After you take Fire damage or gain the {@condition Burning|OTMDnD5e} condition, this condition ends."
 							]
 						},
 						{
@@ -4388,12 +4388,12 @@
 							"Lose 1 stack."
 						],
 						[
-							"10\u201319 (Success)",
+							"10–19 (Success)",
 							"1 success.",
 							"No change."
 						],
 						[
-							"2\u20139 (Failure)",
+							"2–9 (Failure)",
 							"1 failure.",
 							"No change."
 						],
@@ -5028,7 +5028,7 @@
 						],
 						[
 							"25",
-							"Intimidate a powerful figure with significant protections\u2014without immediately triggering retaliation."
+							"Intimidate a powerful figure with significant protections—without immediately triggering retaliation."
 						]
 					]
 				}
@@ -5672,7 +5672,8 @@
 					"type": "entries",
 					"name": "Multiple Bonus Dice",
 					"entries": [
-						"A roll can't have more than one Boon Die or more than one Bane Die. If a roll that already has a Boon Die would gain another, you don't roll a second die. Instead, the roll's Boon Die increases by one size, from d4 to d6 or from d6 to d8. A Bane Die increases in the same way. When effects grant dice of different sizes, start with the largest die and increase it once for each other effect. A Bonus Die can't be larger than a d12. Once it reaches that size, further dice of the same kind have no effect. Multiple instances of the same effect, such as being {@condition Blessed|OTMDnD5e} by two different creatures, count as one effect and grant only one die."
+						"A roll can't have more than one Boon Die or more than one Bane Die. If a roll that already has a Boon Die would gain another, you don't roll a second die. Instead, the roll's Boon Die increases by one size, from d4 to d6 or from d6 to d8. A Bonus Die can't be larger than a d12. A Bane Die increases in the same way.",
+						"When effects grant dice of different sizes, start with the largest die and increase it once for each other effect. Once it reaches that size, further dice of the same kind have no effect. Multiple instances of the same effect, such as being {@condition Blessed|OTMDnD5e} by two different creatures, count as one effect and grant only one die."
 					]
 				},
 				{
@@ -5688,8 +5689,7 @@
 					"entries": [
 						"If a roll has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB} as well as a Bonus Die, roll the d20 twice as normal, but roll each Bonus Die only once."
 					]
-				},
-				"{@i See also} {@variantrule Advantage|XPHB}, {@variantrule Disadvantage|XPHB}, and {@variantrule D20 Test|XPHB}."
+				}
 			]
 		},
 		{
@@ -5697,8 +5697,7 @@
 			"source": "OTMDnD5e",
 			"ruleType": "C",
 			"entries": [
-				"A Boon Die is a {@variantrule Bonus Die|OTMDnD5e} that you add to a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Boon Dice on the same roll increase its size (d4 to d6 to d8) instead of adding more dice.",
-				"{@i See also} {@variantrule Bonus Die|OTMDnD5e}."
+				"A Boon Die is a {@variantrule Bonus Die|OTMDnD5e} that you add to a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Boon Dice on the same roll increase its size (d4 to d6 to d8 to d10 to d12) instead of adding more dice."
 			]
 		},
 		{
@@ -5706,8 +5705,7 @@
 			"source": "OTMDnD5e",
 			"ruleType": "C",
 			"entries": [
-				"A Bane Die is a {@variantrule Bonus Die|OTMDnD5e} that you subtract from a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Bane Dice on the same roll increase its size (d4 to d6 to d8) instead of adding more dice.",
-				"{@i See also} {@variantrule Bonus Die|OTMDnD5e}."
+				"A Bane Die is a {@variantrule Bonus Die|OTMDnD5e} that you subtract from a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Bane Dice on the same roll increase its size (d4 to d6 to d8 to d10 to d12) instead of adding more dice."
 			]
 		}
 	],
@@ -5731,7 +5729,7 @@
 			"name": "Thrown",
 			"abbreviation": "T",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
+			"template": "{{prop_name}} ({{item.range}} ft.)",
 			"entries": [
 				{
 					"type": "entries",
@@ -5747,7 +5745,7 @@
 			"name": "Ammunition",
 			"abbreviation": "AMMO",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
+			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
 			"entries": [
 				{
 					"type": "entries",
