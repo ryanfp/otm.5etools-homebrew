@@ -17,7 +17,8 @@
 		"test:file-props": "test-file-props",
 		"test:img-directories": "node _test/test-img-dir.js",
 		"test:html": "node _test/test-html.js",
-		"test": "npm run build:clean && npm run test:json && npm run test:file-locations && npm run test:file-names && npm run test:file-props && npm run test:img-directories && npm run test:file-contents && npm run test:html"
+		"test": "npm run build:clean && npm run test:json && npm run test:file-locations && npm run test:file-names && npm run test:file-props && npm run test:img-directories && npm run test:file-contents && npm run test:html",
+		"devbrew": "node _draft/OTM5e/merge.mjs"
 	},
 	"repository": {
 		"type": "git",
