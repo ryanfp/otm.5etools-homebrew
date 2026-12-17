@@ -18,7 +18,7 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1797479913,
+		"dateLastModified": 1797480832,
 		"edition": "one",
 		"spellSchools": {
 			"BM": {
@@ -32,7 +32,7 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "9ea5df2eab"
+		"_dateLastModifiedHash": "10f7afe9a0"
 	},
 	"baseitem": [
 		{
@@ -3264,7 +3264,7 @@
 							"type": "entries",
 							"name": "Rattled Immunity",
 							"entries": [
-								"If you're immune to the {@condition Rattled|OTMDnD5e} condition, you're immune to the Disrupted condition."
+								"If you're {@variantrule Immunity|XPHB|Immune} to the {@condition Rattled|OTMDnD5e} condition, you're immune to the Disrupted condition."
 							]
 						}
 					]
@@ -3443,7 +3443,7 @@
 							"type": "entries",
 							"name": "Condition Resistance",
 							"entries": [
-								"If you're {@variantrule Immune|XPHB}  to Cold damage, you're Immune to the Frostbite condition. If you're {{@variantrule Resistant|XPHB} to Cold damage, you have {@variantrule Advantage|XPHB} on {@variantrule saving throws} to resist the Frostbite condition."
+								"If you're {@variantrule Immunity|XPHB|Immune}  to Cold damage, you're Immune to the Frostbite condition. If you're {@variantrule Resistance|XPHB|Resistant} to Cold damage, you have {@variantrule Advantage|XPHB} on {@variantrule saving throws} to resist the Frostbite condition."
 							]
 						}
 					]
@@ -3483,7 +3483,7 @@
 							"type": "entries",
 							"name": "Condition Resistance",
 							"entries": [
-								"If you're immune to Cold damage, you're immune to the Frozen condition. If you're resistant to Cold damage, you have {@variantrule Advantage|XPHB} on saving throws to resist the Frozen condition."
+								"If you're {@variantrule Immunity|XPHB|Immune} to Cold damage, you're Immune to the Frozen condition. If you're {@variantrule Resistance|XPHB|Resistant} to Cold damage, you have {@variantrule Advantage|XPHB} on saving throws to resist the Frozen condition."
 							]
 						}
 					]
@@ -3516,7 +3516,7 @@
 							"type": "entries",
 							"name": "Condition Immunities",
 							"entries": [
-								"You're immune to the {@condition Charmed|OTMDnD5e}, {@condition Frightened|OTMDnD5e}, and {@condition Frenzied|OTMDnD5e} conditions."
+								"You're {@variantrule Immunity|XPHB|Immune} to the {@condition Charmed|OTMDnD5e}, {@condition Frightened|OTMDnD5e}, and {@condition Frenzied|OTMDnD5e} conditions."
 							]
 						}
 					]
@@ -3993,7 +3993,7 @@
 							"type": "entries",
 							"name": "Dazed Immunity",
 							"entries": [
-								"If you're immune to the {@condition Dazed|OTMDnD5e} condition, you're immune to the Rattled condition."
+								"If you're {@variantrule Immunity|XPHB|Immune} to the {@condition Dazed|OTMDnD5e} condition, you're immune to the Rattled condition."
 							]
 						}
 					]
@@ -4302,7 +4302,7 @@
 							"type": "entries",
 							"name": "Resistance Affected",
 							"entries": [
-								"Your susceptibility to Lightning and Cold damage increases by one tier (Immune → Resistant → Neutral → Weak → Vulnerable)."
+								"Your susceptibility to Lightning damage and Cold damage increases by one tier (Immune → Resistant → Neutral → Weak → Vulnerable)."
 							]
 						},
 						{
