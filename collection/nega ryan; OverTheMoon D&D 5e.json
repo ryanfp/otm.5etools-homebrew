@@ -3106,15 +3106,15 @@
 											"The Confused creature takes the {@action Dodge|XPHB} action and ends its turn."
 										],
 										[
-											"2–3",
+											"2\u20133",
 											"The Confused creature takes no {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB} and uses all of its {@variantrule speed|XPHB|movement} to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"4–5",
+											"4\u20135",
 											"The Confused creature can take either an action or a Bonus Action, and then moves half its {@variantrule Speed|XPHB} in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"6–7",
+											"6\u20137",
 											"The Confused creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn."
 										],
 										[
@@ -3363,7 +3363,7 @@
 							"type": "entries",
 							"name": "Chaotic",
 							"entries": [
-								"Roll a d8. On a roll of 1–7, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
+								"Roll a d8. On a roll of 1\u20137, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
 							]
 						},
 						{
@@ -4388,12 +4388,12 @@
 							"Lose 1 stack."
 						],
 						[
-							"10–19 (Success)",
+							"10\u201319 (Success)",
 							"1 success.",
 							"No change."
 						],
 						[
-							"2–9 (Failure)",
+							"2\u20139 (Failure)",
 							"1 failure.",
 							"No change."
 						],
@@ -4562,7 +4562,7 @@
 			"name": "Thrown",
 			"abbreviation": "T",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
 			"entries": [
 				{
 					"type": "entries",
@@ -4578,7 +4578,7 @@
 			"name": "Ammunition",
 			"abbreviation": "AMMO",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
 			"entries": [
 				{
 					"type": "entries",
@@ -5395,7 +5395,7 @@
 						],
 						[
 							"25",
-							"Intimidate a powerful figure with significant protections—without immediately triggering retaliation."
+							"Intimidate a powerful figure with significant protections\u2014without immediately triggering retaliation."
 						]
 					]
 				}
