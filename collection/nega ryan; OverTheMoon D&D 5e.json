@@ -18,7 +18,7 @@
 			}
 		],
 		"dateAdded": 1793951982,
-		"dateLastModified": 1797221436,
+		"dateLastModified": 1797479913,
 		"edition": "one",
 		"spellSchools": {
 			"BM": {
@@ -32,7 +32,7 @@
 				"color": "7b70ae"
 			}
 		},
-		"_dateLastModifiedHash": "29db158f4a"
+		"_dateLastModifiedHash": "9ea5df2eab"
 	},
 	"baseitem": [
 		{
@@ -2911,7 +2911,7 @@
 							"type": "entries",
 							"name": "Hindered",
 							"entries": [
-								"You have a {@variantrule Bonus Die|OTMDnD5e|Bane Die} on attack rolls and saving throws."
+								"You have a {@variantrule Bane Die [Bonus Dice]|OTMDnD5e|Bane Die} on attack rolls and saving throws."
 							]
 						}
 					]
@@ -2963,7 +2963,7 @@
 							"type": "entries",
 							"name": "Favored",
 							"entries": [
-								"You have a {@variantrule Bonus Die|OTMDnD5e|Boon Die} on attack rolls and saving throws."
+								"You have a {@variantrule Boon Die [Bonus Dice]|OTMDnD5e|Boon Die} on attack rolls and saving throws."
 							]
 						}
 					]
@@ -3106,15 +3106,15 @@
 											"The Confused creature takes the {@action Dodge|XPHB} action and ends its turn."
 										],
 										[
-											"2\u20133",
-											"The Confused creature takes no {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB} and uses all of its movement to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
+											"2–3",
+											"The Confused creature takes no {@variantrule Action|XPHB|action} or {@variantrule Bonus Action|XPHB} and uses all of its {@variantrule speed|XPHB|movement} to move in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"4\u20135",
+											"4–5",
 											"The Confused creature can take either an action or a Bonus Action, and then moves half its {@variantrule Speed|XPHB} in a randomly determined direction. Roll a d8 to determine which cardinal/sub-cardinal direction it moves."
 										],
 										[
-											"6\u20137",
+											"6–7",
 											"The Confused creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn."
 										],
 										[
@@ -3174,7 +3174,7 @@
 							"type": "entries",
 							"name": "Limited Actions",
 							"entries": [
-								"On your turn, you can only take an {@variantrule Action|XPHB|action}, or take a {@variantrule Bonus Action|XPHB}. If you become Dazed during your turn, your turn ends. You can make only one attack when you take the {@action Attack|XPHB} action, regardless of how many additional attacks you can normally make."
+								"On your turn, you can only take an {@variantrule action|XPHB|action}, or a {@variantrule Bonus Action|XPHB}. If you become Dazed during your turn, your turn ends. You can make only one attack when you take the {@action Attack|XPHB} action, regardless of how many additional attacks you can normally make."
 							]
 						},
 						{
@@ -3363,7 +3363,7 @@
 							"type": "entries",
 							"name": "Chaotic",
 							"entries": [
-								"Roll a d8. On a roll of 1\u20137, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
+								"Roll a d8. On a roll of 1–7, the frenzied creature takes the {@action Attack|XPHB} action or the {@action Magic|XPHB} action against a randomly determined creature within its reach or range. The creature can only perform an Exploit of 2nd degree or lower, or cast a spell of 3rd level or lower. If a creature cannot perform either action, it ends its turn. On an 8, the frenzied creature can act normally."
 							]
 						},
 						{
@@ -3443,7 +3443,7 @@
 							"type": "entries",
 							"name": "Condition Resistance",
 							"entries": [
-								"If you're immune to Cold damage, you're immune to the Frostbite condition. If you're resistant to Cold damage, you have {@variantrule Advantage|XPHB} on saving throws to resist the Frostbite condition."
+								"If you're {@variantrule Immune|XPHB}  to Cold damage, you're Immune to the Frostbite condition. If you're {{@variantrule Resistant|XPHB} to Cold damage, you have {@variantrule Advantage|XPHB} on {@variantrule saving throws} to resist the Frostbite condition."
 							]
 						}
 					]
@@ -3627,14 +3627,14 @@
 							"type": "entries",
 							"name": "Attacks Affected",
 							"entries": [
-								"Attack rolls against you have {@variantrule Disadvantage|XPHB}, and your attack rolls have {@variantrule Advantage|XPHB}."
+								"{@variantrule Attack Rolls|XPHB} against you have {@variantrule Disadvantage|XPHB}, and your attack rolls have {@variantrule Advantage|XPHB}."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Surprise",
 							"entries": [
-								"If you're Hidden from every enemy when you roll {@variantrule Initiative|XPHB}, you have Advantage on the roll."
+								"If you're Hidden from every enemy when you roll {@variantrule Initiative|XPHB}, you have {@variantrule Advantage|XPHB} on the roll."
 							]
 						},
 						{
@@ -3657,7 +3657,7 @@
 											"type": "item",
 											"name": "Revealed",
 											"entries": [
-												"You make an attack roll, cast a spell with a Verbal component, or make a sound louder than a whisper. You stop being Hidden from every creature immediately after the roll, spell, or sound."
+												"You make an {@variantrule Attack Roll|XPHB}, cast a spell with a Verbal component, or make a sound louder than a whisper. You stop being Hidden from every creature immediately after the roll, spell, or sound."
 											]
 										},
 										{
@@ -3960,7 +3960,7 @@
 							"type": "entries",
 							"name": "Attacks Affected",
 							"entries": [
-								"You have {@variantrule Disadvantage|XPHB} on attack rolls. An attack roll against you has {@variantrule Advantage|XPHB} if the attacker is within 5 feet of you. Otherwise, that attack roll has Disadvantage."
+								"You have {@variantrule Disadvantage|XPHB} on attack rolls. An attack roll against you has {@variantrule Advantage|XPHB} if the attacker is within 5 feet of you. Otherwise, that attack roll has {@variantrule Disadvantage|XPHB}."
 							]
 						}
 					]
@@ -4388,12 +4388,12 @@
 							"Lose 1 stack."
 						],
 						[
-							"10\u201319 (Success)",
+							"10–19 (Success)",
 							"1 success.",
 							"No change."
 						],
 						[
-							"2\u20139 (Failure)",
+							"2–9 (Failure)",
 							"1 failure.",
 							"No change."
 						],
@@ -4542,48 +4542,415 @@
 			]
 		}
 	],
-	"variantrule": [
+	"itemProperty": [
 		{
-			"name": "Desperate Actions",
+			"name": "Reach",
+			"abbreviation": "R",
 			"source": "OTMDnD5e",
-			"ruleType": "C",
+			"template": "{{prop_name}}",
 			"entries": [
-				"When you take a Desperate Action, choose one of the following options.",
 				{
 					"type": "entries",
+					"name": "Reach",
 					"entries": [
-						{
-							"type": "entries",
-							"name": "Crawl",
-							"entries": [
-								"You crawl up to 5 feet. This movement doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks}, and you can't use it to right yourself. You can't crawl into or through {@variantrule Difficult Terrain|XPHB} unless you're already in it."
-							]
-						},
-						{
-							"type": "entries",
-							"name": "Brace",
-							"entries": [
-								"You put up the best defense you can muster. Until the start of your next turn, each {@variantrule Critical Hit|XPHB} you take causes 1 failed {@variantrule Death Saving Throw|XPHB|death saving throw} and gives you 1 stack of the {@condition Wounded|OTMDnD5e} condition, instead of 2 failed death saving throws."
-							]
-						},
-						{
-							"type": "entries",
-							"name": "Shout",
-							"entries": [
-								"You cry out for aid. One ally within 30 feet of you can immediately move up to half its {@variantrule Speed|XPHB} directly toward you. This movement doesn't provoke Opportunity Attacks."
-							]
-						},
-						{
-							"type": "entries",
-							"name": "Inspire",
-							"entries": [
-								"You instill courage in an ally. Choose an ally you can see within 30 feet of you. That ally gains 1 {@variantrule Inspiration|OTMDnD5e|Inspiration Die}."
-							]
-						}
+						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
 					]
 				}
 			]
 		},
+		{
+			"name": "Thrown",
+			"abbreviation": "T",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.)",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Thrown",
+					"entries": [
+						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
+						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ammunition",
+			"abbreviation": "AMMO",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.range}} ft.; {{item.ammoType}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Ammunition",
+					"entries": [
+						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
+						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aerodynamic",
+			"abbreviation": "AER",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.dmg2}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Aerodynamic",
+					"entries": [
+						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Agile",
+			"abbreviation": "AGI",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Agile",
+					"entries": [
+						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB} later on the same turn, provided you aren't holding another weapon in your other hand. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
+					]
+				}
+			]
+		},
+		{
+			"name": "Armor-Piercing",
+			"abbreviation": "AP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Armor-Piercing",
+					"entries": [
+						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
+						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
+					]
+				}
+			]
+		},
+		{
+			"name": "Attached",
+			"abbreviation": "ATT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Attached",
+					"entries": [
+						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brutal",
+			"abbreviation": "BRU",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Brutal",
+					"entries": [
+						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Concussive",
+			"abbreviation": "CONC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Concussive",
+					"entries": [
+						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
+					]
+				}
+			]
+		},
+		{
+			"name": "CQC",
+			"abbreviation": "CQC",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "CQC",
+					"entries": [
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Cumbersome",
+			"abbreviation": "CUM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Cumbersome",
+					"entries": [
+						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
+					]
+				}
+			]
+		},
+		{
+			"name": "Demolitionist",
+			"abbreviation": "DEM",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Demolitionist",
+					"entries": [
+						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
+					]
+				}
+			]
+		},
+		{
+			"name": "Firearm",
+			"abbreviation": "FIR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Firearm",
+					"entries": [
+						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
+						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
+					]
+				}
+			]
+		},
+		{
+			"name": "Indirect",
+			"abbreviation": "IND",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Indirect",
+					"entries": [
+						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
+					]
+				}
+			]
+		},
+		{
+			"name": "Misfire",
+			"abbreviation": "MSF",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Misfire",
+					"entries": [
+						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Parry",
+			"abbreviation": "PAR",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Parry",
+					"entries": [
+						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Precise",
+			"abbreviation": "PRE",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Precise",
+					"entries": [
+						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
+					]
+				}
+			]
+		},
+		{
+			"name": "Recoil",
+			"abbreviation": "RCL",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Recoil",
+					"entries": [
+						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Reload",
+			"abbreviation": "RLD",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}} ({{item.reload}})",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Reload",
+					"entries": [
+						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
+					]
+				}
+			]
+		},
+		{
+			"name": "Returning",
+			"abbreviation": "RET",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Returning",
+					"entries": [
+						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scatter",
+			"abbreviation": "SCT",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scatter",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
+						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
+					]
+				}
+			]
+		},
+		{
+			"name": "Scourge",
+			"abbreviation": "SCG",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Scourge",
+					"entries": [
+						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
+					]
+				}
+			]
+		},
+		{
+			"name": "Special",
+			"abbreviation": "SP",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Special",
+					"entries": [
+						"This weapon has a custom property that is detailed in this description."
+					]
+				}
+			]
+		},
+		{
+			"name": "Subtle",
+			"abbreviation": "SUB",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Subtle",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Unsportsmanlike",
+			"abbreviation": "UNS",
+			"source": "OTMDnD5e",
+			"template": "{{prop_name}}",
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Unsportsmanlike",
+					"entries": [
+						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
+					]
+				}
+			]
+		}
+	],
+	"skill": [
+		{
+			"name": "Culture",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall the customs, laws, and etiquette of another culture, or convey simple ideas without a shared language."
+			]
+		},
+		{
+			"name": "Engineering",
+			"source": "OTMDnD5e",
+			"ability": "int",
+			"entries": [
+				"Recall how a structure or device works, or advance a project involving building, invention, or mathematics."
+			]
+		},
+		{
+			"name": "Streetwise",
+			"source": "OTMDnD5e",
+			"ability": "cha",
+			"entries": [
+				"Find your way through the people and places of a city, such as locating a black market or getting word on a local rumor."
+			]
+		}
+	],
+	"variantrule": [
 		{
 			"name": "Skill: Acrobatics",
 			"source": "OTMDnD5e",
@@ -5028,7 +5395,7 @@
 						],
 						[
 							"25",
-							"Intimidate a powerful figure with significant protections\u2014without immediately triggering retaliation."
+							"Intimidate a powerful figure with significant protections—without immediately triggering retaliation."
 						]
 					]
 				}
@@ -5537,6 +5904,47 @@
 			]
 		},
 		{
+			"name": "Desperate Actions",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"When you take a Desperate Action, choose one of the following options.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Crawl",
+							"entries": [
+								"You crawl up to 5 feet. This movement doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks}, and you can't use it to right yourself. You can't crawl into or through {@variantrule Difficult Terrain|XPHB} unless you're already in it."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Brace",
+							"entries": [
+								"You put up the best defense you can muster. Until the start of your next turn, each {@variantrule Critical Hit|XPHB} you take causes 1 failed {@variantrule Death Saving Throw|XPHB|death saving throw} and gives you 1 stack of the {@condition Wounded|OTMDnD5e} condition, instead of 2 failed death saving throws."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Shout",
+							"entries": [
+								"You cry out for aid. One ally within 30 feet of you can immediately move up to half its {@variantrule Speed|XPHB} directly toward you. This movement doesn't provoke Opportunity Attacks."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Inspire",
+							"entries": [
+								"You instill courage in an ally. Choose an ally you can see within 30 feet of you. That ally gains 1 {@variantrule Inspiration|OTMDnD5e|Inspiration Die}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"name": "Heat",
 			"source": "OTMDnD5e",
 			"ruleType": "C",
@@ -5649,471 +6057,180 @@
 			]
 		},
 		{
-			"name": "Bonus Die",
+			"name": "Bonus Dice",
 			"source": "OTMDnD5e",
 			"ruleType": "C",
 			"entries": [
-				"A Bonus Die is an extra die that you roll along with the d20 when you make a {@variantrule D20 Test|XPHB}. Features, spells, and conditions can give you a Bonus Die on specific rolls, such as attack rolls, saving throws, or ability checks with a particular skill or tool. A Bonus Die is a d4 unless the effect that grants it says otherwise, and it comes in two kinds.",
+				"A Bonus Die is an extra die that you roll along with the d20 when you make a {@variantrule D20 Test|XPHB}. Features, spells, and conditions can give you a Bonus Die on specific rolls, such as attack rolls, saving throws, or ability checks with a particular skill or tool. A Bonus Die is a d4 unless the effect that grants it says otherwise.",
+				"Every Bonus Die is either a {@variantrule Boon Die|OTMDnD5e}, which you add to the roll's total, or a {@variantrule Bane Die|OTMDnD5e}, which you subtract from it. A roll can have one of each. If it does, roll both. They don't cancel each other. Each kind grows larger when a roll gains more than one, as explained in its own entry.",
+				"If a roll has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB} as well as a Bonus Die, roll the d20 twice as normal, but roll each Bonus Die only once.",
+				"{@i See also} {@variantrule Bane Die|OTMDnD5e}, {@variantrule Boon Die|OTMDnD5e}, and {@variantrule D20 Test|XPHB}."
+			]
+		},
+		{
+			"name": "Boon Die [Bonus Dice]",
+			"source": "OTMDnD5e",
+			"ruleType": "C",
+			"entries": [
+				"A Boon Die is a {@variantrule Bonus Die|OTMDnD5e} that improves a {@variantrule D20 Test|XPHB}. Features, spells, and conditions, such as the {@condition Blessed|OTMDnD5e} condition, can give you a Boon Die on specific rolls, such as {@variantrule attack roll|XPHB|attack rolls}, {@variantrule saving throw|XPHB|Saving Throws}, or {@variantrule ability check|XPHB|ability checks} with a particular skill or tool. When you make a roll that has a Boon Die, roll the Boon Die along with the d20 and add the number rolled to the roll's total. A Boon Die is a d4 unless the effect that grants it says otherwise.",
 				{
 					"type": "entries",
-					"name": "Boon Die",
+					"name": "Multiple Boon Dice",
 					"entries": [
-						"You add the number rolled on a Boon Die to the roll's total."
+						"A roll can't have more than one Boon Die. If a roll that already has a Boon Die would gain another, you don't roll a second die. Instead, the Boon Die increases by one size: from d4 to d6, d6 to d8, and so on. If effects grant Boon Dice of different sizes, start with the largest die and increase it once for each other effect. A Boon Die can't be larger than a d12. Once it reaches that size, further Boon Dice have no effect. Multiple instances of the same effect, such as being {@condition Blessed|OTMDnD5e} by two different creatures, count as one effect and grant only one Boon Die."
 					]
 				},
 				{
 					"type": "entries",
-					"name": "Bane Die",
+					"name": "Boon and Bane Dice",
 					"entries": [
-						"You subtract the number rolled on a Bane Die from the roll's total."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Multiple Bonus Dice",
-					"entries": [
-						"A roll can't have more than one Boon Die or more than one Bane Die. If a roll that already has a Boon Die would gain another, you don't roll a second die. Instead, the roll's Boon Die increases by one size, from d4 to d6 or from d6 to d8. A Bonus Die can't be larger than a d12. A Bane Die increases in the same way.",
-						"When effects grant dice of different sizes, start with the largest die and increase it once for each other effect. Once it reaches that size, further dice of the same kind have no effect. Multiple instances of the same effect, such as being {@condition Blessed|OTMDnD5e} by two different creatures, count as one effect and grant only one die."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Boon and Bane Together",
-					"entries": [
-						"A roll can have both a Boon Die and a Bane Die. If it does, roll both. They don't cancel each other."
+						"A roll can have both a Boon Die and a {@variantrule Bane Die|OTMDnD5e}. If it does, roll both. They don't cancel each other."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Advantage and Disadvantage",
 					"entries": [
-						"If a roll has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB} as well as a Bonus Die, roll the d20 twice as normal, but roll each Bonus Die only once."
+						"If a roll with a Boon Die also has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB}, roll the d20 twice as normal, but roll the Boon Die only once."
 					]
 				}
 			]
 		},
 		{
-			"name": "Boon Die",
+			"name": "Bane Die [Bonus Dice]",
 			"source": "OTMDnD5e",
 			"ruleType": "C",
 			"entries": [
-				"A Boon Die is a {@variantrule Bonus Die|OTMDnD5e} that you add to a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Boon Dice on the same roll increase its size (d4 to d6 to d8 to d10 to d12) instead of adding more dice."
+				"A Bane Die is a {@variantrule Bonus Die|OTMDnD5e} that hinders a {@variantrule D20 Test|XPHB}. Features, spells, and conditions, such as the {@condition Baned|OTMDnD5e} condition, can give you a Bane Die on specific rolls, such as {@variantrule attack roll|XPHB|attack rolls}, {@variantrule saving throw|XPHB|Saving Throws}, or {@variantrule ability check|XPHB|ability checks} with a particular skill or tool. When you make a roll that has a Bane Die, roll the Bane Die along with the d20 and subtract the number rolled from the roll's total. A Bane Die is a d4 unless the effect that grants it says otherwise.",
+				{
+					"type": "entries",
+					"name": "Multiple Bane Dice",
+					"entries": [
+						"A roll can't have more than one Bane Die. If a roll that already has a Bane Die would gain another, you don't roll a second die. Instead, the Bane Die increases by one size: from d4 to d6, d6 to d8, and so on. If effects grant Bane Dice of different sizes, start with the largest die and increase it once for each other effect. A Bane Die can't be larger than a d12. Once it reaches that size, further Bane Dice have no effect. Multiple instances of the same effect, such as being {@condition Baned|OTMDnD5e} by two different creatures, count as one effect and grant only one Bane Die."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Boon and Bane Dice",
+					"entries": [
+						"A roll can have both a {@variantrule Boon Die|OTMDnD5e} and a Bane Die. If it does, roll both. They don't cancel each other."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Advantage and Disadvantage",
+					"entries": [
+						"If a roll with a Bane Die also has {@variantrule Advantage|XPHB} or {@variantrule Disadvantage|XPHB}, roll the d20 twice as normal, but roll the Bane Die only once."
+					]
+				}
 			]
 		},
 		{
-			"name": "Bane Die",
+			"name": "Condition",
 			"source": "OTMDnD5e",
 			"ruleType": "C",
 			"entries": [
-				"A Bane Die is a {@variantrule Bonus Die|OTMDnD5e} that you subtract from a {@variantrule D20 Test|XPHB}'s total. It's a d4 unless an effect says otherwise. Additional Bane Dice on the same roll increase its size (d4 to d6 to d8 to d10 to d12) instead of adding more dice."
-			]
-		}
-	],
-	"itemProperty": [
-		{
-			"name": "Reach",
-			"abbreviation": "R",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
+				"A condition is a temporary game state. The definition of a condition says how it affects its recipient, and various rules define how to end a condition. This glossary defines these conditions:",
 				{
-					"type": "entries",
-					"name": "Reach",
-					"entries": [
-						"A Reach weapon has a number in parentheses after the Reach property. When you attack with the weapon, as well as when determining your {@variantrule Reach|XPHB|reach} for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it, the weapon adds that many feet to your reach."
+					"type": "list",
+					"style": "list-hang-notitle",
+					"columns": 3,
+					"items": [
+						"{@condition Baned|OTMDnD5e}",
+						"{@condition Bleeding|OTMDnD5e}",
+						"{@condition Blessed|OTMDnD5e}",
+						"{@condition Blinded|OTMDnD5e}",
+						"{@condition Burning|OTMDnD5e}",
+						"{@condition Charmed|OTMDnD5e}",
+						"{@condition Confused|OTMDnD5e}",
+						"{@condition Corroded|OTMDnD5e}",
+						"{@condition Dazed|OTMDnD5e}",
+						"{@condition Deafened|OTMDnD5e}",
+						"{@condition Disrupted|OTMDnD5e}",
+						"{@condition Downed|OTMDnD5e}",
+						"{@condition Exhaustion|XPHB}",
+						"{@condition Exposed|OTMDnD5e}",
+						"{@condition Frenzied|OTMDnD5e}",
+						"{@condition Frightened|OTMDnD5e}",
+						"{@condition Frostbite|OTMDnD5e}",
+						"{@condition Frozen|OTMDnD5e}",
+						"{@condition Goaded|OTMDnD5e}",
+						"{@condition Grappled|OTMDnD5e}",
+						"{@condition Hastened|OTMDnD5e}",
+						"{@condition Helpless|OTMDnD5e}",
+						"{@condition Hidden|OTMDnD5e}",
+						"{@condition Immobilized|OTMDnD5e}",
+						"{@condition Incapacitated|OTMDnD5e}",
+						"{@condition Invisible|OTMDnD5e}",
+						"{@condition Maimed|OTMDnD5e}",
+						"{@condition Paralyzed|OTMDnD5e}",
+						"{@condition Petrified|OTMDnD5e}",
+						"{@condition Poisoned|OTMDnD5e}",
+						"{@condition Prone|OTMDnD5e}",
+						"{@condition Rattled|OTMDnD5e}",
+						"{@condition Reckless|OTMDnD5e}",
+						"{@condition Restrained|OTMDnD5e}",
+						"{@condition Shocked|OTMDnD5e}",
+						"{@condition Silenced|OTMDnD5e}",
+						"{@condition Slowed|OTMDnD5e}",
+						"{@condition Stupefied|OTMDnD5e}",
+						"{@condition Surprised|OTMDnD5e}",
+						"{@condition Unconscious|OTMDnD5e}",
+						"{@condition Weakened|OTMDnD5e}",
+						"{@condition Wet|OTMDnD5e}",
+						"{@condition Withered|OTMDnD5e}",
+						"{@condition Wounded|OTMDnD5e}"
 					]
-				}
+				},
+				"A condition doesn't stack with itself; a recipient either has a condition or doesn't. The {@condition Exhaustion|XPHB}, {@condition Frostbite|OTMDnD5e}, and {@condition Wounded|OTMDnD5e} conditions are exceptions to that rule."
 			]
 		},
 		{
-			"name": "Thrown",
-			"abbreviation": "T",
+			"name": "Attitude",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Thrown",
-					"entries": [
-						"If a weapon has the Thrown property, you can throw the weapon to make a {@variantrule Ranged Attack|XPHB|ranged attack}, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack roll and damage roll that you use for a melee attack with that weapon.",
-						"A Thrown weapon has a range in parentheses after the Thrown property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
-					]
-				}
+				"A {@variantrule Monster|XPHB|monster} has a starting attitude toward a {@variantrule Player Character|XPHB|player character}: {@variantrule Hostile [Attitude]|OTMDnD5e|Hostile}, {@variantrule Annoyed [Attitude]|OTMDnD5e|Annoyed}, {@variantrule Indifferent [Attitude]|OTMDnD5e|Indifferent}, {@variantrule Polite [Attitude]|OTMDnD5e|Polite}, or {@variantrule Friendly [Attitude]|OTMDnD5e|Friendly}."
 			]
 		},
 		{
-			"name": "Ammunition",
-			"abbreviation": "AMMO",
+			"name": "Annoyed [Attitude]",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.; {{item.ammoType}})",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Ammunition",
-					"entries": [
-						"You can use a weapon that has the Ammunition property to make a {@variantrule Ranged Attack|XPHB|ranged attack} only if you have ammunition to fire from it. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (rounded down) you used in the fight; the rest is lost.",
-						"An Ammunition weapon has a range and the type of ammunition it requires in parentheses after the Ammunition property. The range lists two numbers. The first is the weapon's normal range, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
-					]
-				}
+				"An Annoyed creature views you somewhat unfavorably. You have a {@variantrule Bane Die|OTMDnD5e} on {@variantrule Ability Check|XPHB|Ability Checks} to {@action Influence|XPHB} an Annoyed creature."
 			]
 		},
 		{
-			"name": "Aerodynamic",
-			"abbreviation": "AER",
+			"name": "Friendly [Attitude]",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.dmg2}})",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Aerodynamic",
-					"entries": [
-						"A damage value in parentheses appears with the property. When you throw this weapon to make a ranged attack, it deals that damage instead of its normal damage."
-					]
-				}
+				"A Friendly creature has strong favorable views towards you. You have {@variantrule Advantage|XPHB|Advantage} on {@variantrule Ability Check|XPHB|Ability Checks} to {@action Influence|XPHB} a Friendly creature."
 			]
 		},
 		{
-			"name": "Agile",
-			"abbreviation": "AGI",
+			"name": "Hostile [Attitude]",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Agile",
-					"entries": [
-						"When you take the {@action Attack|XPHB} action on your turn and attack with this weapon, you can make one extra attack with it as a {@variantrule Bonus Action|XPHB} later on the same turn, provided you aren't holding another weapon in your other hand. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
-					]
-				}
+				"A Hostile creature has strong unfavorable views towards you. You have {@variantrule Disadvantage|XPHB} on {@variantrule Ability Check|XPHB|Ability Checks} to {@action Influence|XPHB} a Hostile creature."
 			]
 		},
 		{
-			"name": "Armor-Piercing",
-			"abbreviation": "AP",
+			"name": "Indifferent [Attitude]",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Armor-Piercing",
-					"entries": [
-						"You have a +1 bonus to attack rolls with this weapon against a target that is wearing {@filter armor|items|type=light armor;medium armor;heavy armor} or that has an {@variantrule Armor Class|XPHB|AC} of 18 or higher",
-						"In addition, attacks with this weapon ignore nonmagical {@variantrule Damage Reduction|OTMDnD5e} granted by armor."
-					]
-				}
+				"An Indifferent creature has neutral views towards you, and has no desire to help or hinder you. Indifferent is the default attitude of a {@variantrule Monster|XPHB|monster}, unless otherwise specified."
 			]
 		},
 		{
-			"name": "Attached",
-			"abbreviation": "ATT",
+			"name": "Polite [Attitude]",
 			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
+			"ruleType": "C",
 			"entries": [
-				{
-					"type": "entries",
-					"name": "Attached",
-					"entries": [
-						"This item is strapped or fastened to your hand or arm. Attaching or detaching it takes a {@action Utilize|XPHB} action, and you can't be disarmed of it while it's attached. You can hold an object in that hand, but if this item is a weapon, you can't attack with it while doing so. In addition, you have {@variantrule Disadvantage|XPHB} on attack rolls with other weapons held in that hand and on Dexterity ({@skill Sleight of Hand|XPHB}) checks made with that hand."
-					]
-				}
-			]
-		},
-		{
-			"name": "Brutal",
-			"abbreviation": "BRU",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Brutal",
-					"entries": [
-						"When you score a {@variantrule Critical Hit|XPHB} with this weapon against a creature, you can roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		},
-		{
-			"name": "Concussive",
-			"abbreviation": "CONC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Concussive",
-					"entries": [
-						"Damage from this weapon counts as both Bludgeoning and Piercing damage. A target's {@variantrule Resistance|XPHB} or {@variantrule Immunity|XPHB} reduces this damage only if it applies to both types, and a target's {@variantrule Weakness|OTMDnD5e} or {@variantrule Vulnerability|XPHB} increases it if it applies to either type."
-					]
-				}
-			]
-		},
-		{
-			"name": "CQC",
-			"abbreviation": "CQC",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "CQC",
-					"entries": [
-						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on ranged attack rolls you make with this weapon against a target within 5 feet of you."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cumbersome",
-			"abbreviation": "CUM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Cumbersome",
-					"entries": [
-						"Drawing, stowing, or reloading this weapon always requires a {@action Utilize|XPHB} action, unless the weapon's description says otherwise."
-					]
-				}
-			]
-		},
-		{
-			"name": "Demolitionist",
-			"abbreviation": "DEM",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Demolitionist",
-					"entries": [
-						"This weapon deals double damage to structures and to objects that aren't being worn or carried. In addition, a {@item Shield|XPHB} that is {@variantrule Sacrifice|OTMDnD5e|Sacrificed} against this weapon loses 2 {@variantrule Hit Points|XPHB} for each point of damage it absorbs."
-					]
-				}
-			]
-		},
-		{
-			"name": "Firearm",
-			"abbreviation": "FIR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Firearm",
-					"entries": [
-						"You don't add your ability modifier to attack rolls or damage rolls with this weapon unless the modifier is negative or a feature says otherwise. Ammunition fired from this weapon is destroyed.",
-						"When you fire this weapon, every creature that can hear it within a distance equal to twice the weapon's long range is alerted. This distance doubles in places where sound echoes, such as cave systems, or carries farther, such as underwater."
-					]
-				}
-			]
-		},
-		{
-			"name": "Indirect",
-			"abbreviation": "IND",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Indirect",
-					"entries": [
-						"This weapon ignores the AC bonus granted by a {@item Shield|XPHB}. In addition, a creature can't take the {@variantrule Sacrifice|OTMDnD5e} reaction in response to a {@variantrule Critical Hit|XPHB} from this weapon."
-					]
-				}
-			]
-		},
-		{
-			"name": "Misfire",
-			"abbreviation": "MSF",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Misfire",
-					"entries": [
-						"A number in parentheses appears with the property. When you roll damage for this weapon, its {@variantrule Heat|OTMDnD5e} increases by 1 for each of its damage dice that rolls that number or lower. If the d20 roll for an attack with this weapon is equal to or lower than its Heat, the weapon {@variantrule Heat|OTMDnD5e|Overheats}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Parry",
-			"abbreviation": "PAR",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Parry",
-					"entries": [
-						"While holding this weapon, when you are hit by a melee attack, you can take a {@variantrule Reaction|XPHB} to add half your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB} against the triggering attack, potentially causing it to miss. You must be proficient with this weapon, and you can't use this property while using a {@item Shield|XPHB}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Precise",
-			"abbreviation": "PRE",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Precise",
-					"entries": [
-						"If you haven't moved during your turn, you don't have {@variantrule Disadvantage|XPHB} on attack rolls with this weapon made at long range. In addition, attacks with this weapon treat {@variantrule Cover|XPHB} as one step lower: Three-Quarters Cover counts as Half Cover, and Half Cover counts as no Cover."
-					]
-				}
-			]
-		},
-		{
-			"name": "Recoil",
-			"abbreviation": "RCL",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Recoil",
-					"entries": [
-						"After you attack with this weapon, you can't make attacks with it beyond its normal range until the end of the turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Reload",
-			"abbreviation": "RLD",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}} ({{item.reload}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Reload",
-					"entries": [
-						"A number in parentheses appears with the property. You can fire this weapon that many times, after which you must take a {@action Utilize|XPHB} action to reload it before you can fire it again. You must have a hand free to do so."
-					]
-				}
-			]
-		},
-		{
-			"name": "Returning",
-			"abbreviation": "RET",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Returning",
-					"entries": [
-						"When you throw this weapon to make a ranged attack and you're proficient with it, the weapon flies back to you immediately after the attack hits or misses. You can catch it if you have a hand free. If you don't catch it, the weapon lands in your space."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scatter",
-			"abbreviation": "SCT",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scatter",
-					"entries": [
-						"As a {@variantrule Bonus Action|XPHB}, you can prime this weapon with extra ammo. You can't prime it unless it has at least one shot loaded. The next time you attack with this weapon, you can fire a blast instead of making the attack roll. The blast fills a {@variantrule Cone [Area of Effect]|XPHB|Cone} with a length equal to this weapon's short range and expends one shot of ammunition.",
-						"Before any creature saves, roll a d20. If the roll is equal to or lower than the weapon's {@variantrule Heat|OTMDnD5e}, the weapon {@variantrule Heat|OTMDnD5e|Overheats} and the blast has no effect. Otherwise, each creature in the Cone makes a Reflex saving throw (DC = 8 + your Proficiency Bonus + any ability modifier you add to attack rolls with this weapon). On a failed save, a creature takes the weapon's damage. On a successful save, it takes half as much damage. Roll damage once for all creatures."
-					]
-				}
-			]
-		},
-		{
-			"name": "Scourge",
-			"abbreviation": "SCG",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Scourge",
-					"entries": [
-						"A Scourge weapon adds extra feet to your reach when you attack with it, as well as when determining your reach for {@variantrule Opportunity Attack|XPHB|Opportunity Attacks} with it. A number in parentheses appears with the property. The weapon adds that much in range to its reach, but through a length of flexible material rather than a long, stiff material."
-					]
-				}
-			]
-		},
-		{
-			"name": "Special",
-			"abbreviation": "SP",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special",
-					"entries": [
-						"This weapon has a custom property that is detailed in this description."
-					]
-				}
-			]
-		},
-		{
-			"name": "Subtle",
-			"abbreviation": "SUB",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Subtle",
-					"entries": [
-						"You have {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} (Dexterity) or {@skill Sleight of Hand|XPHB} (Dexterity) checks made to hide or conceal this weapon. In addition, when you hit a creature with this weapon and that creature hasn't taken a turn yet in the current combat, it can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Unsportsmanlike",
-			"abbreviation": "UNS",
-			"source": "OTMDnD5e",
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Unsportsmanlike",
-					"entries": [
-						"When you hit a creature that has the {@condition Prone|XPHB}, {@condition Restrained|XPHB}, or {@condition Exposed|OTMDnD5e} condition with this weapon, roll one additional damage die of this weapon and add it to the damage."
-					]
-				}
-			]
-		}
-	],
-	"skill": [
-		{
-			"name": "Culture",
-			"source": "OTMDnD5e",
-			"ability": "int",
-			"entries": [
-				"Recall the customs, laws, and etiquette of another culture, or convey simple ideas without a shared language."
-			]
-		},
-		{
-			"name": "Engineering",
-			"source": "OTMDnD5e",
-			"ability": "int",
-			"entries": [
-				"Recall how a structure or device works, or advance a project involving building, invention, or mathematics."
-			]
-		},
-		{
-			"name": "Streetwise",
-			"source": "OTMDnD5e",
-			"ability": "cha",
-			"entries": [
-				"Find your way through the people and places of a city, such as locating a black market or getting word on a local rumor."
+				"A Polite creature views you somewhat favorably. You have a {@variantrule Boon Die|OTMDnD5e} on {@variantrule Ability Check|XPHB|Ability Checks} to {@action Influence|XPHB} a Polite creature."
 			]
 		}
 	]
